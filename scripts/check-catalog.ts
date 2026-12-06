@@ -10,6 +10,7 @@ import {
   catalog,
   type Category,
 } from "../src/lib/catalog.ts";
+import { siteBase } from "../src/lib/base-path.ts";
 import { site } from "../src/lib/site.ts";
 
 const REQUIRED_DISCLOSURE =
@@ -47,6 +48,30 @@ function assert(condition: boolean, message: string) {
 }
 
 assert(site.disclosure === REQUIRED_DISCLOSURE, "Disclosure sentence drifted.");
+assert(
+  site.tiktokUrl === "https://www.tiktok.com/@edcpocketdumpdaily",
+  "TikTok URL drifted.",
+);
+assert(
+  site.youtubeUrl === "https://www.youtube.com/@EDCPocketDumpDaily",
+  "YouTube URL drifted.",
+);
+assert(
+  site.instagramUrl === "https://www.instagram.com/edcpocketdumpdaily",
+  "Instagram URL drifted.",
+);
+assert(siteBase(undefined) === "/", "Unset VITE_BASE_PATH should fall back to /.");
+assert(siteBase("") === "/", "Empty VITE_BASE_PATH should fall back to /.");
+assert(siteBase("   ") === "/", "Blank VITE_BASE_PATH should fall back to /.");
+assert(siteBase("/") === "/", "Root VITE_BASE_PATH should stay /.");
+assert(
+  siteBase("/edc-pocket-dump") === "/edc-pocket-dump/",
+  "A project subpath should keep a leading and trailing slash.",
+);
+assert(
+  siteBase("edc-pocket-dump/") === "/edc-pocket-dump/",
+  "A subpath missing its leading slash should gain one.",
+);
 assert(
   AMAZON_LINK_REL === REQUIRED_REL,
   "Amazon link rel drifted from the required value.",

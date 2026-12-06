@@ -1,11 +1,10 @@
-import { ArrowUpRight } from "lucide-react";
+import { HeaderSocialLinks } from "@/components/SocialLinks.tsx";
 import { site } from "@/lib/site.ts";
-import { Button } from "@/components/ui/button.tsx";
 
 export function Header() {
   return (
     <header className="border-b border-[#e0a15a]/35 bg-[#101317] pt-[env(safe-area-inset-top)]">
-      <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
+      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 md:flex-row md:items-center">
         <a href="#gear" className="flex min-w-0 flex-1 items-center gap-3 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring">
           <Mark />
           <span className="min-w-0">
@@ -20,12 +19,7 @@ export function Header() {
             </span>
           </span>
         </a>
-        <Button asChild variant="outline" size="sm" className="rounded-full px-3">
-          <a href={site.tiktokUrl} target="_blank" rel="noopener noreferrer">
-            TikTok
-            <ArrowUpRight aria-hidden="true" />
-          </a>
-        </Button>
+        <HeaderSocialLinks />
       </div>
       <p className="mx-auto max-w-6xl px-4 pb-2.5 text-[12px] leading-snug text-[#cfc8bc] sm:text-[13px]">
         {site.disclosure}
