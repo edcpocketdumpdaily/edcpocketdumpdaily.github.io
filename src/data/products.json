@@ -1,0 +1,42 @@
+[
+  {
+    "id": "olight-arktac-ultra",
+    "name": "Olight ArkTac Ultra Flashlight",
+    "category": "Flashlights",
+    "description": "A flat pocket light with a wide flood and a tighter spotlight in the same body, plus a clip that keeps it up front instead of lost in the bottom of a pocket.",
+    "image": "gear/olight-arktac-ultra.svg",
+    "amazonUrl": "https://www.amazon.com/s?k=Olight+ArkTac+Ultra+Flashlight&tag=edcpocketdu0b-20",
+    "featured": true,
+    "addedDate": "2026-12-02"
+  },
+  {
+    "id": "nextorch-ta70",
+    "name": "NEXTORCH TA70 Tactical Flashlight",
+    "category": "Flashlights",
+    "description": "An ultra-slim flat tactical light with a tail paddle and a steel clip, made to sit flat in a pocket instead of rolling around with your keys.",
+    "image": "gear/nextorch-ta70.svg",
+    "amazonUrl": "https://www.amazon.com/s?k=NEXTORCH+TA70+Tactical+Flashlight&tag=edcpocketdu0b-20",
+    "featured": false,
+    "addedDate": "2026-11-28"
+  },
+  {
+    "id": "nextorch-pioneer-mt20",
+    "name": "NEXTORCH Pioneer MT20 Multitool",
+    "category": "Multitools",
+    "description": "A rescue-style multitool built around spring-loaded shears, with pliers and a blade for the dumps that carry more than a knife and a light.",
+    "image": "gear/nextorch-pioneer-mt20.svg",
+    "amazonUrl": "https://www.amazon.com/s?k=NEXTORCH+Pioneer+MT20+Multitool&tag=edcpocketdu0b-20",
+    "featured": true,
+    "addedDate": "2026-11-20"
+  },
+  {
+    "id": "everyday-pocket-knife",
+    "name": "Everyday Pocket Knife",
+    "category": "Knives",
+    "description": "A folding pocket knife for everyday clip carry — the kind of blade that lands on the table at the start of a dump.",
+    "image": "gear/everyday-pocket-knife.svg",
+    "amazonUrl": "https://www.amazon.com/s?k=everyday+pocket+knife&tag=edcpocketdu0b-20",
+    "featured": false,
+    "addedDate": "2026-11-15"
+  }
+]
