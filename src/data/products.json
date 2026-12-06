@@ -1,42 +1,572 @@
 [
   {
-    "id": "olight-arktac-ultra",
-    "name": "Olight ArkTac Ultra Flashlight",
-    "category": "Flashlights",
-    "description": "A flat pocket light with a wide flood and a tighter spotlight in the same body, plus a clip that keeps it up front instead of lost in the bottom of a pocket.",
-    "image": "gear/olight-arktac-ultra.svg",
-    "amazonUrl": "https://www.amazon.com/s?k=Olight+ArkTac+Ultra+Flashlight&tag=edcpocketdu0b-20",
-    "featured": true,
-    "addedDate": "2026-12-02"
+    "id": "B015TKUPIC",
+    "asin": "B015TKUPIC",
+    "name": "NOCO Boost GB40 1000A jump starter",
+    "category": "Power & Tech",
+    "description": "A 1,000-amp NOCO Boost GB40 jump starter meant to live in a glove box. If the car battery is under 2 volts, hold the manual override for 3 seconds, which turns the safety features off.",
+    "imageUrl": "",
+    "amazonUrl": "https://www.amazon.com/dp/B015TKUPIC",
+    "firstSeen": "2026-12-05"
   },
   {
-    "id": "nextorch-ta70",
-    "name": "NEXTORCH TA70 Tactical Flashlight",
-    "category": "Flashlights",
-    "description": "An ultra-slim flat tactical light with a tail paddle and a steel clip, made to sit flat in a pocket instead of rolling around with your keys.",
-    "image": "gear/nextorch-ta70.svg",
-    "amazonUrl": "https://www.amazon.com/s?k=NEXTORCH+TA70+Tactical+Flashlight&tag=edcpocketdu0b-20",
-    "featured": false,
-    "addedDate": "2026-11-28"
+    "id": "B01M5J3NB1",
+    "asin": "B01M5J3NB1",
+    "name": "Ridge Wallet, gunmetal aluminum",
+    "category": "Wallets",
+    "description": "A Ridge aluminum wallet in gunmetal.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71s4hTAo28L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01M5J3NB1",
+    "firstSeen": "2026-12-05"
   },
   {
-    "id": "nextorch-pioneer-mt20",
-    "name": "NEXTORCH Pioneer MT20 Multitool",
-    "category": "Multitools",
-    "description": "A rescue-style multitool built around spring-loaded shears, with pliers and a blade for the dumps that carry more than a knife and a light.",
-    "image": "gear/nextorch-pioneer-mt20.svg",
-    "amazonUrl": "https://www.amazon.com/s?k=NEXTORCH+Pioneer+MT20+Multitool&tag=edcpocketdu0b-20",
-    "featured": true,
-    "addedDate": "2026-11-20"
-  },
-  {
-    "id": "everyday-pocket-knife",
-    "name": "Everyday Pocket Knife",
+    "id": "B000EHYZKK",
+    "asin": "B000EHYZKK",
+    "name": "Buck 110 Folding Hunter (Ebony and Brass)",
     "category": "Knives",
-    "description": "A folding pocket knife for everyday clip carry — the kind of blade that lands on the table at the start of a dump.",
-    "image": "gear/everyday-pocket-knife.svg",
-    "amazonUrl": "https://www.amazon.com/s?k=everyday+pocket+knife&tag=edcpocketdu0b-20",
-    "featured": false,
-    "addedDate": "2026-11-15"
+    "description": "The classic Buck 110 Folding Hunter in ebony and brass, at 7.2 oz, with a 3.75 inch 420HC clip-point blade, a leather sheath, and a lockback, made in the USA.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nu-yQ+fDL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000EHYZKK",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "B078VCNRSY",
+    "asin": "B078VCNRSY",
+    "name": "Buck 110 Folding Hunter LT (Nylon)",
+    "category": "Knives",
+    "description": "The Buck 110 LT uses the same 3.75 inch 420HC blade and lockback in a nylon handle, at 3.2 oz, less than half the weight of the classic.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71qG-noE8KL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B078VCNRSY",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "B000GAWSDG",
+    "asin": "B000GAWSDG",
+    "name": "Casio F-91W (standard, B000GAWSDG)",
+    "category": "Watches",
+    "description": "The classic Casio F-91W digital watch. This is a different listing from the green F-91W.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51mu4w1lJwL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000GAWSDG",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "B07FFBHM7F",
+    "asin": "B07FFBHM7F",
+    "name": "Timex Expedition Scout 40mm",
+    "category": "Watches",
+    "description": "A 40mm Timex Expedition Scout field watch.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hiPOhYVEL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07FFBHM7F",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "B077MH1HLL",
+    "asin": "B077MH1HLL",
+    "name": "Achiou Touchscreen Knit Winter Gloves",
+    "category": "Car & Winter",
+    "description": "Touchscreen knit winter gloves.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81BoBJlPHRL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B077MH1HLL",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B0GJTFXNRX",
+    "asin": "B0GJTFXNRX",
+    "name": "Apple AirTag (2nd generation)",
+    "category": "Power & Tech",
+    "description": "A second-generation Apple AirTag.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Qd9Z9caRL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJTFXNRX",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B0D54JZTHY",
+    "asin": "B0D54JZTHY",
+    "name": "Apple AirTag 4-pack (1st generation)",
+    "category": "Power & Tech",
+    "description": "A 4-pack of original first-generation Apple AirTags.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61bMNCeAUAL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D54JZTHY",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B000WGD13U",
+    "asin": "B000WGD13U",
+    "name": "Fisher Space Pen Bullet 400B (Matte Black)",
+    "category": "Pens",
+    "description": "The matte black Fisher Bullet Space Pen. The classic Bullet has no clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61QfIHGnpYL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000WGD13U",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B005DI0XM4",
+    "asin": "B005DI0XM4",
+    "name": "Leatherman Wingman",
+    "category": "Multitools",
+    "description": "Leatherman's Wingman multi-tool.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61GlHan4zVL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B005DI0XM4",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B08HSPJH9L",
+    "asin": "B08HSPJH9L",
+    "name": "Mechanix Wear ColdWork Original Winter Work Gloves",
+    "category": "Car & Winter",
+    "description": "Mechanix Wear ColdWork Original winter work gloves. The listing called out size XL; other sizes may differ.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61BkwSerhdL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08HSPJH9L",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B0CN1G9F4V",
+    "asin": "B0CN1G9F4V",
+    "name": "Osprey Daylite Plus (Blue Spikemoss / Alkaline)",
+    "category": "Bags & Slings",
+    "description": "An Osprey Daylite Plus daypack in Blue Spikemoss / Alkaline. The sleeve fits most laptops up to 14 inches.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71LS0eBFWqL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN1G9F4V",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B07DLZXZV1",
+    "asin": "B07DLZXZV1",
+    "name": "Streamlight MicroStream USB",
+    "category": "Flashlights",
+    "description": "A USB-rechargeable Streamlight MicroStream pocket flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81ahF6b1aLL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07DLZXZV1",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B005PO9T44",
+    "asin": "B005PO9T44",
+    "name": "Zojirushi 16 oz stainless mug",
+    "category": "Coffee",
+    "description": "A 16 oz Zojirushi stainless travel mug.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Ift9B3vGL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B005PO9T44",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "B07V37GVY9",
+    "asin": "B07V37GVY9",
+    "name": "AstroAI 27-inch 2-in-1 ice scraper",
+    "category": "Car & Winter",
+    "description": "A 27-inch AstroAI 2-in-1 ice scraper and snow brush.",
+    "imageUrl": "https://m.media-amazon.com/images/I/612TX2XULjL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07V37GVY9",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "B07V26CHW8",
+    "asin": "B07V26CHW8",
+    "name": "AstroAI 27-inch ice scraper, 2-pack",
+    "category": "Car & Winter",
+    "description": "A two-pack of the 27-inch AstroAI ice scrapers.",
+    "imageUrl": "https://m.media-amazon.com/images/I/7147G8oyx-L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07V26CHW8",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "B08L7Z7H61",
+    "asin": "B08L7Z7H61",
+    "name": "AstroAI 46-inch extendable ice scraper",
+    "category": "Car & Winter",
+    "description": "A 46-inch extendable AstroAI ice scraper, sized for a truck or SUV.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71487LQiILL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08L7Z7H61",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "B07QR4Q42L",
+    "asin": "B07QR4Q42L",
+    "name": "AstroAI AIRUN H 12V plug-in tire inflator",
+    "category": "Power & Tech",
+    "description": "A 12-volt plug-in AstroAI AIRUN H tire inflator.",
+    "imageUrl": "https://m.media-amazon.com/images/I/716tSu7xkqL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR4Q42L",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B0CS3B7MD8",
+    "asin": "B0CS3B7MD8",
+    "name": "AstroAI L7 cordless tire inflator",
+    "category": "Power & Tech",
+    "description": "A cordless AstroAI L7 tire inflator.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71E8Cc-0ctL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS3B7MD8",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B07HYWFGN8",
+    "asin": "B07HYWFGN8",
+    "name": "CRKT Provoke",
+    "category": "Knives",
+    "description": "A CRKT Provoke kinematic folding knife.",
+    "imageUrl": "",
+    "amazonUrl": "https://www.amazon.com/dp/B07HYWFGN8",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B006M9NIDO",
+    "asin": "B006M9NIDO",
+    "name": "Gerber Dime",
+    "category": "Multitools",
+    "description": "A keychain-size Gerber Dime multi-tool.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hPSrKsTZL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B006M9NIDO",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B07DD69QN3",
+    "asin": "B07DD69QN3",
+    "name": "Gerber Suspension NXT",
+    "category": "Multitools",
+    "description": "A full-size Gerber Suspension NXT multi-tool.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71tYG5COZJL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07DD69QN3",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B09T8YPT1X",
+    "asin": "B09T8YPT1X",
+    "name": "Kershaw Appa",
+    "category": "Knives",
+    "description": "A Kershaw Appa folding knife.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71O2H2-7cwL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09T8YPT1X",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B00TP8B0WA",
+    "asin": "B00TP8B0WA",
+    "name": "Outdoor Edge RazorLite",
+    "category": "Knives",
+    "description": "A replaceable-blade Outdoor Edge RazorLite folding knife.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ZvemGOsTL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00TP8B0WA",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B0HK3QJBMQ",
+    "asin": "B0HK3QJBMQ",
+    "name": "Spyderco Native 5 50th Anniversary",
+    "category": "Knives",
+    "description": "A limited 50th anniversary Spyderco Native 5 with amber bone handles, sold in a collector's box.",
+    "imageUrl": "",
+    "amazonUrl": "https://www.amazon.com/dp/B0HK3QJBMQ",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B092DZCM42",
+    "asin": "B092DZCM42",
+    "name": "Victorinox Classic SD",
+    "category": "Multitools",
+    "description": "The small red Victorinox Classic SD Swiss Army knife.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51TUuUfhtCL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B092DZCM42",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "B08PF6NHLJ",
+    "asin": "B08PF6NHLJ",
+    "name": "CIVIVI Praxis C803F",
+    "category": "Knives",
+    "description": "The full-size CIVIVI Praxis folding knife. This is a different listing from the Mini Praxis.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61XGVFG6YkL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08PF6NHLJ",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B0CYQJ77TT",
+    "asin": "B0CYQJ77TT",
+    "name": "Contigo Autoseal West Loop 16 oz, 2-pack",
+    "category": "Coffee",
+    "description": "A two-count pack of 16 oz Contigo Autoseal West Loop travel mugs.",
+    "imageUrl": "https://m.media-amazon.com/images/I/613wl+nMP9L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYQJ77TT",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B09PMDF6DZ",
+    "asin": "B09PMDF6DZ",
+    "name": "Hogue Deka (polymer, CPM MagnaCut)",
+    "category": "Knives",
+    "description": "A Hogue Deka folding knife with a polymer handle and a CPM MagnaCut blade, in the polymer wharncliffe variant.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51oXIeOSA9L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09PMDF6DZ",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B013R3Q7B2",
+    "asin": "B013R3Q7B2",
+    "name": "JavaPresse Manual Coffee Grinder",
+    "category": "Coffee",
+    "description": "A manual JavaPresse coffee grinder.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61w4BRgEnGL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B013R3Q7B2",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B01L8MUHIS",
+    "asin": "B01L8MUHIS",
+    "name": "SHARPAL 101N",
+    "category": "Sharpeners",
+    "description": "A compact SHARPAL knife sharpener.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71xgBDwsHvL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01L8MUHIS",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B00009YV6L",
+    "asin": "B00009YV6L",
+    "name": "Smith's DCS4",
+    "category": "Sharpeners",
+    "description": "A Smith's DCS4 pocket sharpener.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71yqzenWsWL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00009YV6L",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B0CQ81BR6M",
+    "asin": "B0CQ81BR6M",
+    "name": "Sofirn SC13",
+    "category": "Flashlights",
+    "description": "A 1,300-lumen Sofirn SC13 flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/713g1JVesRL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ81BR6M",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B009YKHZ96",
+    "asin": "B009YKHZ96",
+    "name": "Work Sharp Guided Field Sharpener",
+    "category": "Sharpeners",
+    "description": "Work Sharp's Guided Field Sharpener.",
+    "imageUrl": "https://m.media-amazon.com/images/I/719xdR+uCVL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B009YKHZ96",
+    "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "B07BQXXNQY",
+    "asin": "B07BQXXNQY",
+    "name": "Casio F-91W (green, B07BQXXNQY)",
+    "category": "Watches",
+    "description": "A green Casio F-91W digital watch. This is a different listing from the standard F-91W.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51CDDdLdj+L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07BQXXNQY",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "B000KSCEH4",
+    "asin": "B000KSCEH4",
+    "name": "Gerber Paraframe Mini",
+    "category": "Knives",
+    "description": "A small Gerber frame-lock pocket knife.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71eTlAghAkL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000KSCEH4",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "B07BHTRNDM",
+    "asin": "B07BHTRNDM",
+    "name": "Kershaw Fringe",
+    "category": "Knives",
+    "description": "A Kershaw Fringe folding knife.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ky+TXvzdL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07BHTRNDM",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "B0BTB213Q6",
+    "asin": "B0BTB213Q6",
+    "name": "Kershaw Iridium",
+    "category": "Knives",
+    "description": "A Kershaw Iridium folding knife. The listing title says Reverse Tanto, but the specs and photos show a spear point.",
+    "imageUrl": "https://m.media-amazon.com/images/I/41gEDOKcEFL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTB213Q6",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "B07D4GYYBJ",
+    "asin": "B07D4GYYBJ",
+    "name": "RovyVon A3",
+    "category": "Flashlights",
+    "description": "A compact RovyVon A3 flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/510BXBlD3oL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07D4GYYBJ",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "B0047BIWSK",
+    "asin": "B0047BIWSK",
+    "name": "AeroPress Original",
+    "category": "Coffee",
+    "description": "The original AeroPress coffee maker.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61u3sW4Vx4L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0047BIWSK",
+    "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "B0BF8FPH5L",
+    "asin": "B0BF8FPH5L",
+    "name": "CIVIVI Mini Praxis",
+    "category": "Knives",
+    "description": "The smaller CIVIVI Praxis folding knife. This is a different listing from the full-size Praxis.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61PDmgOGSfL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BF8FPH5L",
+    "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "B0074FI28Q",
+    "asin": "B0074FI28Q",
+    "name": "Kershaw Cryo",
+    "category": "Knives",
+    "description": "A Kershaw Cryo folding knife.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-Dxc1U9SL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0074FI28Q",
+    "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "B0GJCSMVDC",
+    "asin": "B0GJCSMVDC",
+    "name": "Olight Baton Ultra",
+    "category": "Flashlights",
+    "description": "A compact high-output Olight flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71BR51XgLeL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJCSMVDC",
+    "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "B0C54ZH8WW",
+    "asin": "B0C54ZH8WW",
+    "name": "Olight iMini 2",
+    "category": "Flashlights",
+    "description": "A tiny keychain-size Olight flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61lxVb8FBKL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0C54ZH8WW",
+    "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "B0C9D7R1B6",
+    "asin": "B0C9D7R1B6",
+    "name": "Anker Nano 10K",
+    "category": "Power & Tech",
+    "description": "Anker's 10,000 mAh Nano power bank.",
+    "imageUrl": "https://m.media-amazon.com/images/I/612I9lQVRiL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9D7R1B6",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "B0CZ9M6X8Q",
+    "asin": "B0CZ9M6X8Q",
+    "name": "Anker Zolo 10K",
+    "category": "Power & Tech",
+    "description": "Anker's 10,000 mAh Zolo power bank. It pairs with the Olight iUltra as a small pocket kit.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wj4AVKTGL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9M6X8Q",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "B0D5MK3D98",
+    "asin": "B0D5MK3D98",
+    "name": "Kershaw Bel Air Black",
+    "category": "Knives",
+    "description": "The Bel Air design in an all-black finish.",
+    "imageUrl": "",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5MK3D98",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "B0CSDZHX5L",
+    "asin": "B0CSDZHX5L",
+    "name": "Kershaw Bel Air Bright Nickel/BlackWash",
+    "category": "Knives",
+    "description": "A USA-made Kershaw Bel Air with a CPM MagnaCut blade and a Bright Nickel/BlackWash handle.",
+    "imageUrl": "https://m.media-amazon.com/images/I/6102qE5JjDL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSDZHX5L",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "B0FYDFNDSG",
+    "asin": "B0FYDFNDSG",
+    "name": "Olight iUltra",
+    "category": "Flashlights",
+    "description": "A compact Olight flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/617-nQa7BNL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYDFNDSG",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "B009KYJAJY",
+    "asin": "B009KYJAJY",
+    "name": "Casio Duro MDV106-1A",
+    "category": "Watches",
+    "description": "Casio's dive-style Duro watch, sold and shipped by Amazon.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61nHUVwR65L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B009KYJAJY",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "B000GAYQLI",
+    "asin": "B000GAYQLI",
+    "name": "Casio G-Shock DW9052-1V",
+    "category": "Watches",
+    "description": "A digital Casio G-Shock, sold and shipped by Amazon.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51M6FPBw6oL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000GAYQLI",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "B003WPUU0U",
+    "asin": "B003WPUU0U",
+    "name": "Casio G-Shock GA100-1A1",
+    "category": "Watches",
+    "description": "An analog-digital Casio G-Shock.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51dyEL-CrYL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B003WPUU0U",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "B0001P15EO",
+    "asin": "B0001P15EO",
+    "name": "Victorinox Swiss Champ (Black)",
+    "category": "Multitools",
+    "description": "The 33-tool 91mm Swiss Champ in black. A pen and a magnifying glass are built into the handle.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61WkePv3fUL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0001P15EO",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "B0009VCA0I",
+    "asin": "B0009VCA0I",
+    "name": "Kershaw Blur Black (1670BLK)",
+    "category": "Knives",
+    "description": "An assisted-opening Kershaw Blur in black.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61OUsebXW8L._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0009VCA0I",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "B0009VC9Y0",
+    "asin": "B0009VC9Y0",
+    "name": "Kershaw Leek BlackWash (1660BLKW)",
+    "category": "Knives",
+    "description": "A slim assisted-opening Kershaw with a BlackWash finish.",
+    "imageUrl": "https://m.media-amazon.com/images/I/515VHbQkKRL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0009VC9Y0",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "B000UVCUOI",
+    "asin": "B000UVCUOI",
+    "name": "Opinel No.09 Carbon Steel",
+    "category": "Knives",
+    "description": "A classic French folding knife with a carbon steel blade and a twist-ring lock. The listing is in a family shared with the No.08.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51OuPSTTYnL._AC_SL500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000UVCUOI",
+    "firstSeen": "2026-11-24"
   }
 ]

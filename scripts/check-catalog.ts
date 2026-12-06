@@ -4,11 +4,38 @@ import {
   AMAZON_LINK_REL,
   withAmazonAssociateTag,
 } from "../src/lib/amazon.ts";
+import {
+  CATEGORIES,
+  categoriesInUse,
+  catalog,
+  type Category,
+} from "../src/lib/catalog.ts";
 import { site } from "../src/lib/site.ts";
 
 const REQUIRED_DISCLOSURE =
   "As an Amazon Associate I earn from qualifying purchases.";
 const REQUIRED_REL = "nofollow sponsored noopener noreferrer";
+
+const EXPECTED_COUNTS: Record<Category, number> = {
+  Knives: 18,
+  Flashlights: 6,
+  Watches: 6,
+  Multitools: 5,
+  Pens: 1,
+  Wallets: 1,
+  "Bags & Slings": 1,
+  Sharpeners: 3,
+  Coffee: 4,
+  "Power & Tech": 7,
+  "Car & Winter": 5,
+};
+
+const MISSING_PHOTOS = new Set([
+  "Kershaw Bel Air Black",
+  "Spyderco Native 5 50th Anniversary",
+  "CRKT Provoke",
+  "NOCO Boost GB40 1000A jump starter",
+]);
 
 function fail(message: string): never {
   console.error(message);
@@ -66,48 +93,80 @@ const raw = readFileSync(
   new URL("../src/data/products.json", import.meta.url),
   "utf8",
 );
-const products: unknown = JSON.parse(raw);
-assert(Array.isArray(products), "products.json must be an array.");
-assert(products.length > 0, "products.json needs at least one starter item.");
+const parsed: unknown = JSON.parse(raw);
+assert(Array.isArray(parsed), "products.json must be an array.");
+for (const row of parsed) {
+  assert(typeof row === "object" && row !== null, "Every product must be an object.");
+  assert(!("price" in row), "products.json must not store a price.");
+}
 
-const fields = [
-  "id",
-  "name",
-  "category",
-  "description",
-  "image",
-  "amazonUrl",
-  "featured",
-  "addedDate",
-] as const;
+if (!catalog.ok) fail(catalog.error);
+const products = catalog.products;
+assert(products.length === 57, `Expected 57 products, found ${products.length}.`);
+
+const counts = new Map<Category, number>();
+for (const category of CATEGORIES) counts.set(category, 0);
 
 for (const product of products) {
-  assert(
-    typeof product === "object" && product !== null,
-    "Every product must be an object.",
-  );
-  const record = product as Record<string, unknown>;
-  const id = typeof record.id === "string" ? record.id : "unknown item";
-  for (const field of fields) {
-    assert(field in record, `"${id}" is missing ${field}.`);
-  }
-  assert(typeof record.amazonUrl === "string", `"${id}" amazonUrl must be a string.`);
-  const href = withAmazonAssociateTag(record.amazonUrl);
+  counts.set(product.category, (counts.get(product.category) ?? 0) + 1);
+  const href = withAmazonAssociateTag(product.amazonUrl);
   const url = new URL(href);
   assert(
     url.searchParams.get("tag") === AMAZON_ASSOCIATE_TAG,
-    `"${id}" did not receive tag=${AMAZON_ASSOCIATE_TAG}.`,
+    `"${product.id}" did not receive tag=${AMAZON_ASSOCIATE_TAG}.`,
   );
-  const original = new URL(record.amazonUrl);
-  for (const [key, value] of original.searchParams.entries()) {
-    if (key === "tag") continue;
+  assert(
+    url.searchParams.getAll("tag").length === 1,
+    `"${product.id}" has more than one tag.`,
+  );
+  assert(
+    url.pathname === `/dp/${product.asin}`,
+    `"${product.id}" is not a direct /dp/${product.asin} link.`,
+  );
+  const missing = MISSING_PHOTOS.has(product.name);
+  assert(
+    missing === (product.imageUrl === ""),
+    `"${product.name}" has the wrong imageUrl.`,
+  );
+  if (product.imageUrl !== "") {
+    const image = new URL(product.imageUrl);
     assert(
-      url.searchParams.get(key) === value,
-      `"${id}" lost query param ${key}.`,
+      image.protocol === "https:" && image.hostname === "m.media-amazon.com",
+      `"${product.name}" does not hotlink m.media-amazon.com.`,
     );
   }
 }
 
+for (const category of CATEGORIES) {
+  assert(
+    counts.get(category) === EXPECTED_COUNTS[category],
+    `${category} count is ${counts.get(category)}, expected ${EXPECTED_COUNTS[category]}.`,
+  );
+}
+
+assert(
+  categoriesInUse(products).join("|") === CATEGORIES.join("|"),
+  "Category filters should follow the shop order.",
+);
+const withoutPens = products.filter((product) => product.category !== "Pens");
+assert(
+  !categoriesInUse(withoutPens).includes("Pens"),
+  "An empty category should be hidden.",
+);
+
+for (let index = 1; index < products.length; index += 1) {
+  const previous = products[index - 1];
+  const current = products[index];
+  if (!previous || !current) continue;
+  const byDate = previous.firstSeen.localeCompare(current.firstSeen);
+  const byName = previous.name.localeCompare(current.name, "en");
+  assert(
+    byDate > 0 || (byDate === 0 && byName <= 0),
+    "Products are not sorted newest firstSeen first.",
+  );
+}
+
+const withPhotos = products.filter((product) => product.imageUrl !== "").length;
 console.log(
-  `Checked ${products.length} products. Every Amazon link carries tag=${AMAZON_ASSOCIATE_TAG}.`,
+  `Checked ${products.length} products. ${withPhotos} hotlink an Amazon image, ${products.length - withPhotos} use the name tile. Every Amazon link carries tag=${AMAZON_ASSOCIATE_TAG}.`,
 );

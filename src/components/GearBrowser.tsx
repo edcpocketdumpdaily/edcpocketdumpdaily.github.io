@@ -1,7 +1,7 @@
 import { Search, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import {
-  CATEGORIES,
+  categoriesInUse,
   type CategoryFilter,
   type Product,
 } from "@/lib/catalog.ts";
@@ -10,11 +10,13 @@ import { ProductCard } from "@/components/ProductCard.tsx";
 import { Button } from "@/components/ui/button.tsx";
 import { Input } from "@/components/ui/input.tsx";
 
-const FILTERS: CategoryFilter[] = ["All", ...CATEGORIES];
-
 export function GearBrowser({ products }: { products: Product[] }) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CategoryFilter>("All");
+  const filters = useMemo<CategoryFilter[]>(
+    () => ["All", ...categoriesInUse(products)],
+    [products],
+  );
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -83,24 +85,24 @@ export function GearBrowser({ products }: { products: Product[] }) {
             role="toolbar"
             aria-label="Categories"
           >
-          {FILTERS.map((filter) => {
-            const selected = filter === category;
-            return (
-              <button
-                key={filter}
-                type="button"
-                aria-pressed={selected}
-                className={cn(
-                  "h-9 shrink-0 rounded-full border px-3 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                  selected
-                    ? "border-transparent bg-[#e0a15a] text-[#1a120c]"
-                    : "border-white/12 bg-white/5 text-[#f4efe8] hover:border-white/25",
-                )}
-                onClick={() => setCategory(filter)}
-              >
-                {filter}
-              </button>
-            );
+            {filters.map((filter) => {
+              const selected = filter === category;
+              return (
+                <button
+                  key={filter}
+                  type="button"
+                  aria-pressed={selected}
+                  className={cn(
+                    "h-9 shrink-0 rounded-full border px-3 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                    selected
+                      ? "border-transparent bg-[#e0a15a] text-[#1a120c]"
+                      : "border-white/12 bg-white/5 text-[#f4efe8] hover:border-white/25",
+                  )}
+                  onClick={() => setCategory(filter)}
+                >
+                  {filter}
+                </button>
+              );
             })}
           </div>
           <div
