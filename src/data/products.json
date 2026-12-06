@@ -1,5 +1,45 @@
 [
   {
+    "id": "B099284SRR",
+    "asin": "B099284SRR",
+    "name": "Anker 621 MagGo",
+    "category": "Power & Tech",
+    "description": "Pocket-size 5,000mAh magnetic power bank that snaps onto an iPhone, 4.41 oz with up to 7.5W wireless charging.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61cGMXNeZWL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B099284SRR?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "B0CB1FW5FC",
+    "asin": "B0CB1FW5FC",
+    "name": "INIU 10K 45W Power Bank",
+    "category": "Power & Tech",
+    "description": "Compact 10,000mAh power bank with 45W fast charging and a detachable braided USB-C cable. The #1 best seller in Amazon's portable power banks.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71iJQXTXmRL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1FW5FC?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "B0FX7T4H7D",
+    "asin": "B0FX7T4H7D",
+    "name": "INIU 20,000mAh Power Bank",
+    "category": "Power & Tech",
+    "description": "Small 20,000mAh power bank with 22.5W fast charging, a USB-C cable that doubles as a lanyard, and a built-in flashlight.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61qgl72osrL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX7T4H7D?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "B0DWHDM15Q",
+    "asin": "B0DWHDM15Q",
+    "name": "Ridge Magnetic Power Bank",
+    "category": "Power & Tech",
+    "description": "10,000mAh MagSafe-compatible power bank from Ridge with built-in Lightning and USB-C cables, wireless charging and a kickstand.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81AV7BtkRvL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWHDM15Q?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-06"
+  },
+  {
     "id": "B0DT6SS412",
     "asin": "B0DT6SS412",
     "name": "WUBEN G5 Flat EDC Flashlight",
