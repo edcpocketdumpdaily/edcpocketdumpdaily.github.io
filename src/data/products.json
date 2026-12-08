@@ -1,5 +1,85 @@
 [
   {
+    "id": "B07VV78RZ1",
+    "asin": "B07VV78RZ1",
+    "name": "JACO ElitePro Digital Tire Gauge",
+    "category": "Car & Winter",
+    "description": "Digital tire gauge that reads to 0.1 PSI up to 100 PSI, with a brass and steel build, a backlit screen and a bleeder valve.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61u9AtYCrDL._SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07VV78RZ1?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "B08DL764J3",
+    "asin": "B08DL764J3",
+    "name": "Knipex Cobra XS 4 inch Pliers",
+    "category": "Multitools",
+    "description": "A four inch, push-button adjustable German plier that grips nuts up to 24 mm and pipes up to 28 mm, small enough for a coin pocket.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51SDpOkgSLL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08DL764J3?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "B08CS4VB16",
+    "asin": "B08CS4VB16",
+    "name": "Parker Jotter XL Matte Black",
+    "category": "Pens",
+    "description": "A bigger-bodied version of the classic Parker Jotter click pen in matte black, with the signature arrow clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Xmg+mhfgL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08CS4VB16?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "B09BNMWJH9",
+    "asin": "B09BNMWJH9",
+    "name": "Milwaukee Fastback 6-in-1 Folding Utility Knife",
+    "category": "Multitools",
+    "description": "Folding utility knife that carries like a pocket knife, with a wire belt clip, a 1/4 in bit holder with Phillips #2 and slotted bits, and a wire stripper.",
+    "imageUrl": "https://m.media-amazon.com/images/I/614aDUrBBrL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09BNMWJH9?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "B002OOVC84",
+    "asin": "B002OOVC84",
+    "name": "Slice Ceramic Safety Cutter",
+    "category": "Multitools",
+    "description": "Tiny ceramic-blade safety cutter for clamshell packaging and tape, small enough to hang on a keychain.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51yowCaw2cL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B002OOVC84?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "B0HNRKQ3PR",
+    "asin": "B0HNRKQ3PR",
+    "name": "STANLEY Flowstate Spring Bottle 12 oz (Black 2.0)",
+    "category": "Coffee",
+    "description": "Slim 12 oz insulated bottle with a locking dual-action lid and covered sip spout. Double-wall vacuum insulation keeps drinks cold up to 6 hours and iced up to 15 hours. Fits most car cup holders and has an attached carry lanyard. Made from 18/8 recycled stainless steel, BPA-free and dishwasher safe.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51d6O2FB-3L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0HNRKQ3PR?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "B0D52XSWKB",
+    "asin": "B0D52XSWKB",
+    "name": "Wacaco Minipresso GR2",
+    "category": "Coffee",
+    "description": "Hand-pumped portable espresso maker that never plugs in. Up to 18 bar, an adjustable 8 to 12 gram basket and a built-in cup, in a body under 5 inches tall. Just add hot water.",
+    "imageUrl": "https://m.media-amazon.com/images/I/610HhrcUitL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D52XSWKB?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "B097SXK3FG",
+    "asin": "B097SXK3FG",
+    "name": "WORKPRO Premium Utility Knife",
+    "category": "Multitools",
+    "description": "All-metal retractable box cutter, about 3.2 oz, with three blade positions and 10 spare SK5 blades. The #1 utility knife on Amazon right now.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71vDElw8ywL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B097SXK3FG?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-07"
+  },
+  {
     "id": "B099284SRR",
     "asin": "B099284SRR",
     "name": "Anker 621 MagGo",
