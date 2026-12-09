@@ -748,5 +748,25 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51OuPSTTYnL._AC_SL500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B000UVCUOI",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "B0G34KFT1V",
+    "asin": "B0G34KFT1V",
+    "name": "UGREEN Finder Pro Solar Tracker",
+    "category": "Power & Tech",
+    "description": "Solar-powered Apple Find My tracker for keys and bags, with a 110 dB alarm, IP68 waterproofing and a battery rated for up to two years. iPhone only.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61UOjdySuXL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34KFT1V?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "B0842XDFG7",
+    "asin": "B0842XDFG7",
+    "name": "Bialetti Mini Express Moka Set, Red (2-Cup, with 2 Cups)",
+    "category": "Coffee",
+    "description": "Aluminum stovetop moka pot that brews about 2.8 oz of espresso straight into the two included red cups, which sit on a plate that warms as it brews. Works on gas, electric and propane camping stoves. Induction needs a separate adapter plate. Rinse with water only, no dishwasher.",
+    "imageUrl": "https://m.media-amazon.com/images/I/812AAAuD0dL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0842XDFG7?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-09"
   }
 ]
