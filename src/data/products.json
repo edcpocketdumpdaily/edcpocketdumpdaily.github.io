@@ -768,5 +768,25 @@
     "imageUrl": "https://m.media-amazon.com/images/I/812AAAuD0dL._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0842XDFG7?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "B0FK875BRS",
+    "asin": "B0FK875BRS",
+    "name": "Peak Design Everyday Sling 3L",
+    "category": "Bags & Slings",
+    "description": "Compact sling with a weatherproof recycled nylon shell, FlexFold dividers, a quick release strap and a lifetime warranty. Pack Hacker scored it 8.3/10.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81VxWVvXv4L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK875BRS?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "B0D5YZ3244",
+    "asin": "B0D5YZ3244",
+    "name": "Osprey Daylite Shoulder Sling",
+    "category": "Bags & Slings",
+    "description": "6 liter sling that weighs about half a pound, with a padded strap and back panel, and the strap switches to either shoulder. Pack Hacker scored it 7.6/10.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61R8Ecyf17L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YZ3244?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-09"
   }
 ]
