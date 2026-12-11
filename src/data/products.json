@@ -898,5 +898,55 @@
     "imageUrl": "https://m.media-amazon.com/images/I/713xj54VWkL._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B09ZY2MQR5?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "B0HJ95JL6Z",
+    "asin": "B0HJ95JL6Z",
+    "name": "Ember Mug 3 Smart Heated Coffee Mug, 14 oz",
+    "category": "Coffee",
+    "description": "Smart heated mug that holds coffee at the exact temperature you set, with up to 3 hours cordless and all day on the included coaster. First dishwasher-safe Ember mug.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51nD2-Z9uNL._AC_SL1254_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJ95JL6Z?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "B0HD965JSH",
+    "asin": "B0HD965JSH",
+    "name": "Owala SmoothSip Slider Insulated Coffee Cup, 12 oz",
+    "category": "Coffee",
+    "description": "Insulated stainless travel coffee cup with a slide-top spout that's leak-proof when closed. Double-wall insulation keeps drinks hot for hours.",
+    "imageUrl": "https://m.media-amazon.com/images/I/512+ndCcgpL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0HD965JSH?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "B0G66MR7V8",
+    "asin": "B0G66MR7V8",
+    "name": "YETI Rambler 14 oz Mug, Ceramic Lined Stackable",
+    "category": "Coffee",
+    "description": "Ceramic-lined, double-wall insulated stainless mug with a magnetic MagSlider lid. Stacks for storage and is dishwasher safe.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51AQaZkv5WL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0G66MR7V8?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "B07ZGMX2MS",
+    "asin": "B07ZGMX2MS",
+    "name": "SUNWILL 14 oz Insulated Travel Coffee Mug",
+    "category": "Coffee",
+    "description": "Budget double-wall stainless mug with a splash-resistant sliding lid. Low profile fits under most coffee makers and it's dishwasher safe.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71pMdViH3wL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZGMX2MS?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "B0F7KB71C4",
+    "asin": "B0F7KB71C4",
+    "name": "STANLEY Everyday Camp Mug, 24 oz",
+    "category": "Coffee",
+    "description": "Big insulated stainless camp mug with a press-fit drink-through lid. Dishwasher safe and built from 18/8 stainless steel.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61sAXVAfW+L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7KB71C4?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-11"
   }
 ]
