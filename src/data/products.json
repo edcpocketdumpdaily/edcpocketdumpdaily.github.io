@@ -788,5 +788,85 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61R8Ecyf17L._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0D5YZ3244?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "B0HTCNZWSP",
+    "asin": "B0HTCNZWSP",
+    "name": "Klein Outdoors LINEAGE KD212 Pocket Knife",
+    "category": "Knives",
+    "description": "Klein Tools' first EDC folder: a just-under-3-inch D2 drop point blade with black PVD coating, crossbar lock on ceramic ball bearings, grippy glass-reinforced nylon handle and a reversible deep-carry clip, about 2.7 oz.",
+    "imageUrl": "https://m.media-amazon.com/images/P/B0HTCNZWSP.01._SCLZZZZZZZ_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0HTCNZWSP?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B0DT7ZGBR2",
+    "asin": "B0DT7ZGBR2",
+    "name": "Leatherman Rebar 17-in-1 Multi-Tool, Mossy Slate",
+    "category": "Multitools",
+    "description": "Box-shaped 4 inch multitool with 17 all-locking tools, full size pliers, replaceable wire and hard-wire cutters, a saw and a file, all in stainless steel. Backed by a 25 year warranty.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61b35aaQueL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT7ZGBR2?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B01G6C18AG",
+    "asin": "B01G6C18AG",
+    "name": "RESQME The Original Compact Emergency Keychain Car Escape Tool, Pack of 2, Safety Yellow",
+    "category": "Car & Winter",
+    "description": "Made in USA keychain tool with a razor seat belt cutter and a spring loaded steel window breaker spike for tempered side glass. Resets after each use and is TUV certified.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51kXOWuCzqL._AC_SL1200_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01G6C18AG?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B0GMVCYWWJ",
+    "asin": "B0GMVCYWWJ",
+    "name": "Work Sharp Folding Field Sharpener, Multi Stage Pocket Tool (WSEDCFFS)",
+    "category": "Sharpeners",
+    "description": "Pocket-clip folding knife sharpener with a 400 grit diamond plate (20 degree guides) and a fine ceramic hone (25 degree guides) on a glass-filled nylon frame. About 4.8 inches closed and 9.25 inches open, no power needed.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71pcbB0HLmL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMVCYWWJ?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B0DKC356RK",
+    "asin": "B0DKC356RK",
+    "name": "Peak Design Outdoor Sling 2L (Black)",
+    "category": "Bags & Slings",
+    "description": "A 2 liter everyday sling that weighs 177 g and wears crossbody or as a waist pack. 3 pocket interior, magnetic clasp phone pocket (fits up to iPhone 15 Pro Max), weatherproof #5 zips and water repellent fabric.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61WFI4QQ4mL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKC356RK?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B07SVPD6PX",
+    "asin": "B07SVPD6PX",
+    "name": "Buffway Slim Wallet",
+    "category": "Wallets",
+    "description": "Slim front pocket RFID-blocking wallet with 8 slots in carbon fiber black synthetic leather, with over 116,000 ratings.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HYKrPNYEL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B07SVPD6PX?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B077GPND47",
+    "asin": "B077GPND47",
+    "name": "rOtring 600 Ballpoint",
+    "category": "Pens",
+    "description": "Full metal ballpoint pen with a knurled grip and a hex barrel that won't roll off the desk.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61TVl5dtI3L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B077GPND47?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "B08VNH56LY",
+    "asin": "B08VNH56LY",
+    "name": "Casio Illuminator AE1500WH",
+    "category": "Watches",
+    "description": "Wide-face digital watch with a 10-year CR2032 battery, LED backlight, 100m water resistance, five alarms, stopwatch, countdown timer and dual time.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81ZKS8VaINL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08VNH56LY?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-11"
   }
 ]
