@@ -10,39 +10,100 @@ import { ProductCard } from "@/components/ProductCard.tsx";
 import { Button } from "@/components/ui/button.tsx";
 import { Input } from "@/components/ui/input.tsx";
 
+const PAGE_SIZE = 24;
+const NEW_WINDOW_DAYS = 14;
+const NEW_MINIMUM = 6;
+const NEW_FALLBACK_COUNT = 12;
+
+type Scope = "new" | CategoryFilter;
+
 export function GearBrowser({ products }: { products: Product[] }) {
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<CategoryFilter>("All");
+  const [scope, setScope] = useState<Scope>("new");
+  const [visible, setVisible] = useState(PAGE_SIZE);
+  const [today] = useState(() => new Date());
   const filters = useMemo<CategoryFilter[]>(
     () => ["All", ...categoriesInUse(products)],
     [products],
   );
+  const sorted = useMemo(() => [...products].sort(compareNewest), [products]);
+  const recent = useMemo(
+    () => sorted.filter((product) => isWithinLastDays(product.firstSeen, today, NEW_WINDOW_DAYS)),
+    [sorted, today],
+  );
+  const usingFallback = recent.length < NEW_MINIMUM;
+  const newest = usingFallback ? sorted.slice(0, NEW_FALLBACK_COUNT) : recent;
 
-  const filtered = useMemo(() => {
-    const needle = query.trim().toLowerCase();
-    return products.filter((product) => {
-      if (category !== "All" && product.category !== category) return false;
-      if (!needle) return true;
+  const needle = query.trim().toLowerCase();
+  const searching = needle.length > 0;
+  const searchResults = useMemo(() => {
+    if (!needle) return [];
+    return sorted.filter((product) => {
       return (
         product.name.toLowerCase().includes(needle) ||
-        product.description.toLowerCase().includes(needle) ||
-        product.category.toLowerCase().includes(needle)
+        product.description.toLowerCase().includes(needle)
       );
     });
-  }, [category, products, query]);
+  }, [needle, sorted]);
+  const catalogResults = useMemo(() => {
+    if (scope === "new") return [];
+    return sorted.filter(
+      (product) => scope === "All" || product.category === scope,
+    );
+  }, [scope, sorted]);
 
-  function reset() {
+  const mode = searching ? "search" : scope === "new" ? "new" : "catalog";
+  const fullList =
+    mode === "new" ? newest : mode === "search" ? searchResults : catalogResults;
+  const shown = mode === "new" ? fullList : fullList.slice(0, visible);
+  const canLoadMore = mode !== "new" && shown.length < fullList.length;
+
+  function showNew() {
     setQuery("");
-    setCategory("All");
+    setScope("new");
+    setVisible(PAGE_SIZE);
   }
 
-  const summary = describeResults(filtered.length, category, query);
+  function showCategory(category: CategoryFilter) {
+    setQuery("");
+    setScope(category);
+    setVisible(PAGE_SIZE);
+  }
+
+  function updateQuery(value: string) {
+    setQuery(value);
+    setVisible(PAGE_SIZE);
+  }
+
+  const title =
+    mode === "new"
+      ? "New in the last 2 weeks"
+      : mode === "search"
+        ? "Search"
+        : scope === "All"
+          ? "All gear"
+          : scope;
+  const summary = describeResults({
+    shown: shown.length,
+    total: fullList.length,
+    mode,
+    scope,
+    usingFallback,
+  });
 
   return (
     <section id="gear" aria-labelledby="gear-heading" className="flex flex-col gap-4">
-      <h2 id="gear-heading" className="sr-only">
-        Gear from the pocket dumps
-      </h2>
+      <div className="flex flex-col gap-1">
+        <h2 id="gear-heading" className="text-lg font-semibold tracking-tight">
+          {title}
+        </h2>
+        {mode === "new" && usingFallback ? (
+          <p className="text-sm leading-relaxed text-[#cfc8bc]">
+            Fewer than {NEW_MINIMUM} pieces landed in the last 2 weeks, so these
+            are the {NEW_FALLBACK_COUNT} newest.
+          </p>
+        ) : null}
+      </div>
       <form
         role="search"
         className="flex flex-col gap-3"
@@ -65,14 +126,14 @@ export function GearBrowser({ products }: { products: Product[] }) {
             spellCheck={false}
             value={query}
             placeholder="Search a knife, light, or tool"
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => updateQuery(event.target.value)}
             className="pr-11 pl-9"
           />
           {query ? (
             <button
               type="button"
               className="absolute top-1/2 right-2 inline-flex size-8 -translate-y-1/2 items-center justify-center rounded-full text-[#cfc8bc] outline-none hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-ring"
-              onClick={() => setQuery("")}
+              onClick={() => updateQuery("")}
               aria-label="Clear search"
             >
               <X aria-hidden="true" className="size-4" />
@@ -85,25 +146,18 @@ export function GearBrowser({ products }: { products: Product[] }) {
             role="toolbar"
             aria-label="Categories"
           >
-            {filters.map((filter) => {
-              const selected = filter === category;
-              return (
-                <button
-                  key={filter}
-                  type="button"
-                  aria-pressed={selected}
-                  className={cn(
-                    "h-9 shrink-0 rounded-full border px-3 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                    selected
-                      ? "border-transparent bg-[#e0a15a] text-[#1a120c]"
-                      : "border-white/12 bg-white/5 text-[#f4efe8] hover:border-white/25",
-                  )}
-                  onClick={() => setCategory(filter)}
-                >
-                  {filter}
-                </button>
-              );
-            })}
+            <FilterButton pressed={!searching && scope === "new"} onClick={showNew}>
+              New
+            </FilterButton>
+            {filters.map((filter) => (
+              <FilterButton
+                key={filter}
+                pressed={!searching && scope === filter}
+                onClick={() => showCategory(filter)}
+              >
+                {filter}
+              </FilterButton>
+            ))}
           </div>
           <div
             aria-hidden="true"
@@ -112,56 +166,122 @@ export function GearBrowser({ products }: { products: Product[] }) {
         </div>
       </form>
 
-      <p aria-live="polite" className="text-sm text-[#cfc8bc]">
-        {summary}
-      </p>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p aria-live="polite" className="text-sm text-[#cfc8bc]">
+          {summary}
+        </p>
+        {mode !== "new" ? (
+          <button
+            type="button"
+            className="text-sm font-medium text-[#e0a15a] underline-offset-4 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+            onClick={showNew}
+          >
+            Back to new
+          </button>
+        ) : null}
+      </div>
 
-      {filtered.length === 0 ? (
-        <EmptyState category={category} query={query} onReset={reset} />
+      {fullList.length === 0 ? (
+        <EmptyState searching={searching} scope={scope} onReset={showNew} />
       ) : (
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
-          {filtered.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+            {shown.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+          {canLoadMore ? (
+            <Button
+              type="button"
+              variant="outline"
+              className="mx-auto rounded-full"
+              onClick={() => setVisible((count) => count + PAGE_SIZE)}
+            >
+              Load more
+            </Button>
+          ) : null}
+        </>
       )}
     </section>
   );
 }
 
-function describeResults(
-  count: number,
-  category: CategoryFilter,
-  query: string,
-): string {
-  if (count === 0) {
-    if (query.trim()) return "No matches";
-    if (category === "All") return "No gear yet";
-    return `No ${category.toLowerCase()} yet`;
+function FilterButton({
+  pressed,
+  onClick,
+  children,
+}: {
+  pressed: boolean;
+  onClick: () => void;
+  children: string;
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pressed}
+      className={cn(
+        "h-9 shrink-0 rounded-full border px-3 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        pressed
+          ? "border-transparent bg-[#e0a15a] text-[#1a120c]"
+          : "border-white/12 bg-white/5 text-[#f4efe8] hover:border-white/25",
+      )}
+      onClick={onClick}
+    >
+      {children}
+    </button>
+  );
+}
+
+function describeResults({
+  shown,
+  total,
+  mode,
+  scope,
+  usingFallback,
+}: {
+  shown: number;
+  total: number;
+  mode: "new" | "search" | "catalog";
+  scope: Scope;
+  usingFallback: boolean;
+}): string {
+  if (total === 0) {
+    if (mode === "search") return "No matches";
+    if (scope === "All" || scope === "new") return "No gear yet";
+    return `No ${scope.toLowerCase()} yet`;
   }
-  const noun = count === 1 ? "piece" : "pieces";
-  if (category === "All" && !query.trim()) return `${count} ${noun} in the dump`;
-  if (category === "All") return `${count} ${noun}`;
-  return `${count} ${noun} · ${category}`;
+  const noun = total === 1 ? "piece" : "pieces";
+  if (mode === "new") {
+    return usingFallback
+      ? `${total} newest ${noun}`
+      : `${total} ${noun} from the last 2 weeks`;
+  }
+  if (shown < total) {
+    const label = mode === "catalog" && scope !== "All" && scope !== "new" ? ` · ${scope}` : "";
+    return `Showing ${shown} of ${total}${label}`;
+  }
+  if (mode === "catalog" && scope !== "All" && scope !== "new") {
+    return `${total} ${noun} · ${scope}`;
+  }
+  return `${total} ${noun}`;
 }
 
 function EmptyState({
-  category,
-  query,
+  searching,
+  scope,
   onReset,
 }: {
-  category: CategoryFilter;
-  query: string;
+  searching: boolean;
+  scope: Scope;
   onReset: () => void;
 }) {
-  const searching = query.trim().length > 0;
   const title = searching
     ? "Nothing in this pocket"
-    : category === "All"
+    : scope === "new" || scope === "All"
       ? "The dump is empty"
-      : `No ${category.toLowerCase()} yet`;
+      : `No ${scope.toLowerCase()} yet`;
   const detail = searching
-    ? "Try a different word, or clear the filters and look through everything."
+    ? "Try a different word, or go back to what landed in the last 2 weeks."
     : "When a video features one, it will show up here.";
 
   return (
@@ -176,8 +296,46 @@ function EmptyState({
         className="mt-5 rounded-full"
         onClick={onReset}
       >
-        Show everything
+        Back to new
       </Button>
     </div>
   );
+}
+
+function parseFirstSeen(value: string): Date | null {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value.trim());
+  if (!match) return null;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const date = new Date(year, month - 1, day);
+  if (
+    date.getFullYear() !== year ||
+    date.getMonth() !== month - 1 ||
+    date.getDate() !== day
+  ) {
+    return null;
+  }
+  return date;
+}
+
+function isWithinLastDays(firstSeen: string, today: Date, days: number): boolean {
+  const seen = parseFirstSeen(firstSeen);
+  if (!seen) return false;
+  const startToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const age = Math.round((startToday.getTime() - seen.getTime()) / 86_400_000);
+  return age >= 0 && age <= days;
+}
+
+function compareNewest(a: Product, b: Product): number {
+  const aDate = parseFirstSeen(a.firstSeen);
+  const bDate = parseFirstSeen(b.firstSeen);
+  if (aDate && bDate) {
+    const byDate = b.firstSeen.localeCompare(a.firstSeen);
+    if (byDate !== 0) return byDate;
+    return a.name.localeCompare(b.name, "en");
+  }
+  if (aDate) return -1;
+  if (bDate) return 1;
+  return a.name.localeCompare(b.name, "en");
 }
