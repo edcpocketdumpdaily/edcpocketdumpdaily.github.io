@@ -988,5 +988,35 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71khcli9xtL._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0823HYCK2?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "B0D9YTTR8H",
+    "asin": "B0D9YTTR8H",
+    "name": "Rite in the Rain Mini Bolt-Action Pen",
+    "category": "Pens",
+    "description": "A 4.37-inch bolt-action pocket pen made in the USA whose pressurized ink is rated from -30F to 250F and underwater to 35 feet. The bolt keeps it from opening in your pocket.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51294IUCUoL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9YTTR8H?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "B09Q6JJCZB",
+    "asin": "B09Q6JJCZB",
+    "name": "Spyderco Persistence Lightweight",
+    "category": "Knives",
+    "description": "A light everyday folder with a 2.75-inch black-coated 8Cr13MoV blade, grippy FRN handle, liner lock and four-position pocket clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Z6MkAJ7ML._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q6JJCZB?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "B0F2P7J832",
+    "asin": "B0F2P7J832",
+    "name": "Nitecore TINI 3",
+    "category": "Flashlights",
+    "description": "A 600-lumen USB-C keychain flashlight with warm, neutral and cool white output and a small OLED screen that shows brightness and remaining runtime.",
+    "imageUrl": "https://m.media-amazon.com/images/I/41aKVeuM+dL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2P7J832?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-13"
   }
 ]
