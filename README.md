@@ -52,7 +52,7 @@ npm run dev:api
 npm run dev
 ```
 
-`npm run dev` is the storefront at http://localhost:5173. In dev it proxies `/api` to the account service on port 3000 (`npm run dev:api`). The local database is Postgres-compatible files in `.data/pglite`. No password is stored. Sign in with any email. Pocket stats on that local service open with the code `dev`.
+`npm run dev` is the storefront at http://localhost:5173. In dev it proxies `/api` to the account service on port 3000 (`npm run dev:api`). The local database is Postgres-compatible files in `.data/pglite`. Sign in with an email and a password of at least 10 characters. The first visit creates the account. The password is stored only as a scrypt hash. Pocket stats on that local service open with the code `dev`.
 
 Catalog check and static build:
 
@@ -66,9 +66,11 @@ npm run preview
 
 ## Account service
 
-The hosted app is the Next.js routes under `app/api`. `cursor-app.json` asks Grok Build for Postgres. `migrations/0001_accounts.sql` creates users, sessions, favorites, alert signups, and click counts. There is no password column. A session is a random token stored only as a hash.
+The hosted app is the Next.js routes under `app/api`. `cursor-app.json` asks Grok Build for Postgres. `migrations/0001_accounts.sql` creates users, sessions, favorites, alert signups, and click counts. A session is a random token stored only as a hash. Passwords are stored only as scrypt hashes.
 
 `npm run build:hosted` builds that app and applies migrations when `DATABASE_URL` is set. `npm start` runs it. Publish it as a **public** app. A private app sits behind Grok Build sign-in, and the GitHub Pages storefront cannot call it.
+
+`migrations/0002_password.sql` adds `password_hash`. A session is issued only when the password matches that hash. Sign-out deletes the session for the presented token. Alert signup stores an email and returns `{ "ok": true }`. It does not list other people's emails.
 
 After it has a URL, set the GitHub Actions variable `VITE_API_BASE` to that origin (no trailing slash) and rerun the Pages workflow. Until that variable is set, the production storefront does not show sign-in, hearts, My gear, the alert box, or Pocket stats.
 

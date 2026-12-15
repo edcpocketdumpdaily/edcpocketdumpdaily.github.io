@@ -26,7 +26,7 @@ type AccountsValue = {
   signInOpen: boolean;
   openSignIn: () => void;
   closeSignIn: () => void;
-  signIn: (email: string) => Promise<string | null>;
+  signIn: (email: string, password: string) => Promise<string | null>;
   signOut: () => Promise<void>;
   toggleFavorite: (asin: string) => Promise<void>;
   trackClick: (asin: string) => void;
@@ -114,15 +114,22 @@ export function AccountsProvider({ children }: { children: ReactNode }) {
   );
 
   const signIn = useCallback(
-    async (rawEmail: string) => {
+    async (rawEmail: string, rawPassword: string) => {
       const nextEmail = normalizeEmail(rawEmail);
       if (!nextEmail) return "That email doesn't look right.";
+      if (rawPassword.length < 10 || rawPassword.length > 200) return "Use at least 10 characters.";
       try {
         const response = await api("/api/session", {
           method: "POST",
-          body: JSON.stringify({ email: nextEmail }),
+          body: JSON.stringify({ email: nextEmail, password: rawPassword }),
         });
-        if (response.status === 400) return "That email doesn't look right.";
+        if (response.status === 400) {
+          const body: unknown = await response.json().catch(() => null);
+          if (isErrorCode(body, "invalid_password")) return "Use at least 10 characters.";
+          return "That email doesn't look right.";
+        }
+        if (response.status === 401) return "That email and password don't match.";
+        if (response.status === 429) return "Too many tries. Wait a few minutes and try again.";
         if (!response.ok) return "The account service isn't reachable.";
         const body: unknown = await response.json();
         if (!isSession(body)) return "The account service isn't reachable.";
@@ -209,6 +216,15 @@ export function useAccounts(): AccountsValue {
 function readEmail(body: unknown): string | null {
   if (typeof body !== "object" || body === null || !("email" in body)) return null;
   return typeof body.email === "string" ? body.email : null;
+}
+
+function isErrorCode(body: unknown, code: string): boolean {
+  return (
+    typeof body === "object" &&
+    body !== null &&
+    "error" in body &&
+    body.error === code
+  );
 }
 
 function isSession(body: unknown): body is { email: string; token: string } {

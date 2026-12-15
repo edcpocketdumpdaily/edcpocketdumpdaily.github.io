@@ -8,6 +8,7 @@ export function AccountDialog() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
 
@@ -26,7 +27,7 @@ export function AccountDialog() {
     <dialog
       ref={dialogRef}
       aria-labelledby={titleId}
-      className="w-[min(100%,24rem)] max-h-[calc(100dvh-2rem)] rounded-2xl border border-white/12 bg-[#1b2128] p-5 text-foreground shadow-[0_24px_60px_rgba(0,0,0,0.45)]"
+      className="m-auto w-[min(100%,24rem)] max-h-[calc(100dvh-2rem)] rounded-2xl border border-white/12 bg-[#1b2128] p-5 text-foreground shadow-[0_24px_60px_rgba(0,0,0,0.45)]"
       onClose={accounts.closeSignIn}
     >
       <form
@@ -36,7 +37,7 @@ export function AccountDialog() {
           if (pending || offline) return;
           setPending(true);
           setError(null);
-          void accounts.signIn(email).then((message) => {
+          void accounts.signIn(email, password).then((message) => {
             setError(message);
             setPending(false);
           });
@@ -46,8 +47,8 @@ export function AccountDialog() {
           Sign in
         </h2>
         <p className="text-sm leading-relaxed text-[#cfc8bc]">
-          Use your email to keep My gear on this browser. No password, and nothing
-          is emailed yet.
+          Use your email and a password to keep My gear on this browser. The first
+          visit saves that password for this email.
         </p>
         <label className="flex flex-col gap-1.5 text-sm font-medium" htmlFor="account-email">
           Email
@@ -63,6 +64,19 @@ export function AccountDialog() {
             value={email}
             placeholder="you@example.com"
             onChange={(event) => setEmail(event.target.value)}
+          />
+        </label>
+        <label className="flex flex-col gap-1.5 text-sm font-medium" htmlFor="account-password">
+          Password
+          <Input
+            id="account-password"
+            type="password"
+            autoComplete="current-password"
+            required
+            minLength={10}
+            maxLength={200}
+            value={password}
+            onChange={(event) => setPassword(event.target.value)}
           />
         </label>
         {offline ? (

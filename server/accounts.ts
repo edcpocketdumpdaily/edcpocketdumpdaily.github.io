@@ -1,27 +1,48 @@
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { sql } from "./db";
 import { HttpError, bearer } from "./http";
+import { hashPassword, verifyPassword } from "./password";
 
 const MAX_USERS = 5_000;
 const MAX_SESSIONS = 8;
 
 type UserRow = { id: string; email: string };
+type UserAuth = UserRow & { password_hash: string | null };
 
-export async function signInWithEmail(email: string): Promise<{ email: string; token: string }> {
-  const found = await sql<UserRow>("select id, email from users where email = $1", [email]);
+export async function signInWithPassword(
+  email: string,
+  password: string,
+): Promise<{ email: string; token: string }> {
+  const found = await sql<UserAuth>(
+    "select id, email, password_hash from users where email = $1",
+    [email],
+  );
   let user = found[0];
   if (!user) {
     const count = await sql<{ total: number }>("select count(*)::int as total from users");
     if (Number(count[0]?.total ?? 0) >= MAX_USERS) throw new HttpError(429, "slow_down");
-    const inserted = await sql<UserRow>(
-      `insert into users (id, email) values ($1, $2)
-       on conflict (email) do update set email = excluded.email
-       returning id, email`,
-      [randomUUID(), email],
+    const passwordHash = await hashPassword(password);
+    const inserted = await sql<UserAuth>(
+      `insert into users (id, email, password_hash) values ($1, $2, $3)
+       on conflict (email) do nothing
+       returning id, email, password_hash`,
+      [randomUUID(), email, passwordHash],
     );
     user = inserted[0];
+    if (user) return issueSession(user);
+    const again = await sql<UserAuth>(
+      "select id, email, password_hash from users where email = $1",
+      [email],
+    );
+    user = again[0];
   }
-  if (!user) throw new HttpError(503, "unavailable");
+  if (!user || !(await verifyPassword(password, user.password_hash))) {
+    throw new HttpError(401, "invalid_login");
+  }
+  return issueSession(user);
+}
+
+async function issueSession(user: UserRow): Promise<{ email: string; token: string }> {
   await sql("delete from sessions where expires_at <= now()");
   const token = randomBytes(32).toString("base64url");
   const tokenHash = hashToken(token);

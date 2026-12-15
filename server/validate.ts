@@ -8,6 +8,12 @@ export function normalizeEmail(value: unknown): string | null {
   return email;
 }
 
+export function normalizePassword(value: unknown): string | null {
+  if (typeof value !== "string") return null;
+  if (value.length < 10 || value.length > 200) return null;
+  return value;
+}
+
 export function normalizeAsin(value: unknown): string | null {
   if (typeof value !== "string") return null;
   const asin = value.trim().toUpperCase();
