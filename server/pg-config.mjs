@@ -11,7 +11,9 @@ const SSL_QUERY_KEYS = [
 
 /**
  * node-pg leaves SSL off unless the client config sets it. Hosted Postgres
- * rejects that. A local URL stays unchanged.
+ * rejects that. A local URL stays unchanged. Remote connections verify the
+ * server certificate. SSL query params are removed so a URL cannot turn
+ * verification off.
  * @param {string} connectionString
  */
 export function pgClientConfig(connectionString) {
@@ -19,7 +21,7 @@ export function pgClientConfig(connectionString) {
   if (isLocalConnection(connection)) return { connectionString: connection };
   return {
     connectionString: withoutSslQuery(connection),
-    ssl: { rejectUnauthorized: false },
+    ssl: { rejectUnauthorized: true },
   };
 }
 

@@ -2,17 +2,25 @@ import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { sql } from "./db";
 import { HttpError, bearer } from "./http";
 
+const MAX_USERS = 5_000;
+const MAX_SESSIONS = 8;
+
 type UserRow = { id: string; email: string };
 
 export async function signInWithEmail(email: string): Promise<{ email: string; token: string }> {
-  const id = randomUUID();
-  const users = await sql<UserRow>(
-    `insert into users (id, email) values ($1, $2)
-     on conflict (email) do update set email = excluded.email
-     returning id, email`,
-    [id, email],
-  );
-  const user = users[0];
+  const found = await sql<UserRow>("select id, email from users where email = $1", [email]);
+  let user = found[0];
+  if (!user) {
+    const count = await sql<{ total: number }>("select count(*)::int as total from users");
+    if (Number(count[0]?.total ?? 0) >= MAX_USERS) throw new HttpError(429, "slow_down");
+    const inserted = await sql<UserRow>(
+      `insert into users (id, email) values ($1, $2)
+       on conflict (email) do update set email = excluded.email
+       returning id, email`,
+      [randomUUID(), email],
+    );
+    user = inserted[0];
+  }
   if (!user) throw new HttpError(503, "unavailable");
   await sql("delete from sessions where expires_at <= now()");
   const token = randomBytes(32).toString("base64url");
@@ -21,6 +29,17 @@ export async function signInWithEmail(email: string): Promise<{ email: string; t
     `insert into sessions (token_hash, user_id, expires_at)
      values ($1, $2, now() + interval '180 days')`,
     [tokenHash, user.id],
+  );
+  await sql(
+    `delete from sessions
+     where user_id = $1
+       and token_hash not in (
+         select token_hash from sessions
+         where user_id = $1
+         order by created_at desc
+         limit $2
+       )`,
+    [user.id, MAX_SESSIONS],
   );
   return { email: user.email, token };
 }

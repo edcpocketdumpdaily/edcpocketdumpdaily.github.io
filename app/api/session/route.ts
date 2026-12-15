@@ -1,9 +1,19 @@
 import { signInWithEmail, signOut, userFromRequest } from "../../../server/accounts";
-import { HttpError, isRecord, json, preflight, readJson, route } from "../../../server/http";
+import {
+  HttpError,
+  allowHit,
+  isRecord,
+  json,
+  preflight,
+  readJson,
+  route,
+} from "../../../server/http";
 import { normalizeEmail } from "../../../server/validate";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+
+const hits = new Map<string, { n: number; reset: number }>();
 
 export function OPTIONS(request: Request) {
   return preflight(request);
@@ -15,6 +25,7 @@ export const GET = route(async (request) => {
 });
 
 export const POST = route(async (request) => {
+  if (!allowHit(hits, "session", 30)) throw new HttpError(429, "slow_down");
   const body = await readJson(request);
   if (!isRecord(body)) throw new HttpError(400, "invalid_json");
   const email = normalizeEmail(body.email);

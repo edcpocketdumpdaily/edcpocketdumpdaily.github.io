@@ -1,8 +1,8 @@
+import { isCatalogAsin } from "../../../server/catalog-asins";
 import { sql } from "../../../server/db";
 import {
   HttpError,
   allowHit,
-  clientIp,
   empty,
   isRecord,
   preflight,
@@ -21,11 +21,11 @@ export function OPTIONS(request: Request) {
 }
 
 export const POST = route(async (request) => {
-  if (!allowHit(hits, clientIp(request), 60)) throw new HttpError(429, "slow_down");
+  if (!allowHit(hits, "clicks", 600)) throw new HttpError(429, "slow_down");
   const body = await readJson(request);
   if (!isRecord(body)) throw new HttpError(400, "invalid_json");
   const asin = normalizeAsin(body.asin);
-  if (!asin) throw new HttpError(400, "invalid_asin");
+  if (!asin || !isCatalogAsin(asin)) throw new HttpError(400, "invalid_asin");
   await sql(
     `insert into click_counts (asin, clicks) values ($1, 1)
      on conflict (asin) do update

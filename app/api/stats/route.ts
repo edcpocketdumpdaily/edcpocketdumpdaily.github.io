@@ -3,7 +3,6 @@ import {
   HttpError,
   allowHit,
   bearer,
-  clientIp,
   isRecord,
   json,
   preflight,
@@ -37,7 +36,7 @@ export const GET = route(async (request) => {
 
 export const POST = route(async (request) => {
   if (!statsCode()) throw new HttpError(503, "stats_not_configured");
-  if (!allowHit(hits, clientIp(request), 10)) throw new HttpError(429, "slow_down");
+  if (!allowHit(hits, "code", 10)) throw new HttpError(429, "slow_down");
   const body = await readJson(request);
   if (!isRecord(body) || typeof body.code !== "string") throw new HttpError(400, "invalid_code");
   if (!codeMatches(body.code)) throw new HttpError(401, "locked");

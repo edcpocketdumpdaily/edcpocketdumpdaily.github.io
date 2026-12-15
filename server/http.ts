@@ -63,17 +63,15 @@ export function bearer(request: Request): string | null {
   return match[1];
 }
 
-export function clientIp(request: Request): string {
-  const forwarded = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "";
-  if (forwarded !== "") return forwarded.slice(0, 80);
-  return "local";
-}
-
 export function allowHit(bucket: Map<string, { n: number; reset: number }>, key: string, limit: number): boolean {
   const now = Date.now();
-  if (bucket.size > 5_000) bucket.clear();
   const row = bucket.get(key);
   if (!row || row.reset < now) {
+    if (bucket.size > 5_000) {
+      for (const [name, item] of bucket) {
+        if (item.reset < now) bucket.delete(name);
+      }
+    }
     bucket.set(key, { n: 1, reset: now + 60_000 });
     return true;
   }
@@ -108,12 +106,5 @@ function withCors(request: Request, response: Response): Response {
 }
 
 function allowedOrigin(origin: string): boolean {
-  if (STATIC_ORIGINS.has(origin)) return true;
-  try {
-    const url = new URL(origin);
-    if (url.protocol !== "https:") return false;
-    return url.hostname.endsWith(".apps.grok.bot") || url.hostname.endsWith(".vercel.app");
-  } catch {
-    return false;
-  }
+  return STATIC_ORIGINS.has(origin);
 }
