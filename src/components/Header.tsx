@@ -1,4 +1,6 @@
+import { AccountButton } from "@/components/AccountDialog.tsx";
 import { HeaderSocialLinks } from "@/components/SocialLinks.tsx";
+import { accountsEnabled } from "@/lib/accounts-api.ts";
 import { site } from "@/lib/site.ts";
 
 export function Header() {
@@ -19,7 +21,14 @@ export function Header() {
             </span>
           </span>
         </a>
-        <HeaderSocialLinks />
+        {accountsEnabled ? (
+          <div className="flex flex-wrap items-center gap-2 md:shrink-0">
+            <HeaderSocialLinks />
+            <AccountButton />
+          </div>
+        ) : (
+          <HeaderSocialLinks />
+        )}
       </div>
       <p className="mx-auto max-w-6xl px-4 pb-2.5 text-[12px] leading-snug text-[#cfc8bc] sm:text-[13px]">
         {site.disclosure}

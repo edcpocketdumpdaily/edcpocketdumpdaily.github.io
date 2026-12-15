@@ -6,6 +6,7 @@ import {
   type Product,
 } from "@/lib/catalog.ts";
 import { cn } from "@/lib/utils.ts";
+import { useAccounts } from "@/components/AccountsProvider.tsx";
 import { ProductCard } from "@/components/ProductCard.tsx";
 import { Button } from "@/components/ui/button.tsx";
 import { Input } from "@/components/ui/input.tsx";
@@ -15,9 +16,10 @@ const NEW_WINDOW_DAYS = 14;
 const NEW_MINIMUM = 6;
 const NEW_FALLBACK_COUNT = 12;
 
-type Scope = "new" | CategoryFilter;
+type Scope = "new" | "saved" | CategoryFilter;
 
 export function GearBrowser({ products }: { products: Product[] }) {
+  const accounts = useAccounts();
   const [query, setQuery] = useState("");
   const [scope, setScope] = useState<Scope>("new");
   const [visible, setVisible] = useState(PAGE_SIZE);
@@ -46,21 +48,48 @@ export function GearBrowser({ products }: { products: Product[] }) {
     });
   }, [needle, sorted]);
   const catalogResults = useMemo(() => {
-    if (scope === "new") return [];
+    if (scope === "new" || scope === "saved") return [];
     return sorted.filter(
       (product) => scope === "All" || product.category === scope,
     );
   }, [scope, sorted]);
+  const savedResults = useMemo(
+    () => sorted.filter((product) => accounts.favorites.has(product.asin)),
+    [accounts.favorites, sorted],
+  );
 
-  const mode = searching ? "search" : scope === "new" ? "new" : "catalog";
+  const activeScope: Scope = scope === "saved" && !accounts.email ? "new" : scope;
+  const mode = searching
+    ? "search"
+    : activeScope === "new"
+      ? "new"
+      : activeScope === "saved"
+        ? "saved"
+        : "catalog";
   const fullList =
-    mode === "new" ? newest : mode === "search" ? searchResults : catalogResults;
+    mode === "new"
+      ? newest
+      : mode === "search"
+        ? searchResults
+        : mode === "saved"
+          ? savedResults
+          : catalogResults;
   const shown = mode === "new" ? fullList : fullList.slice(0, visible);
   const canLoadMore = mode !== "new" && shown.length < fullList.length;
 
   function showNew() {
     setQuery("");
     setScope("new");
+    setVisible(PAGE_SIZE);
+  }
+
+  function showSaved() {
+    if (!accounts.email) {
+      accounts.openSignIn();
+      return;
+    }
+    setQuery("");
+    setScope("saved");
     setVisible(PAGE_SIZE);
   }
 
@@ -80,9 +109,11 @@ export function GearBrowser({ products }: { products: Product[] }) {
       ? "New in the last 2 weeks"
       : mode === "search"
         ? "Search"
-        : scope === "All"
-          ? "All gear"
-          : scope;
+        : mode === "saved"
+          ? "My gear"
+          : scope === "All"
+            ? "All gear"
+            : scope;
   const summary = describeResults({
     shown: shown.length,
     total: fullList.length,
@@ -146,13 +177,18 @@ export function GearBrowser({ products }: { products: Product[] }) {
             role="toolbar"
             aria-label="Categories"
           >
-            <FilterButton pressed={!searching && scope === "new"} onClick={showNew}>
+            <FilterButton pressed={!searching && activeScope === "new"} onClick={showNew}>
               New
             </FilterButton>
+            {accounts.enabled ? (
+              <FilterButton pressed={!searching && activeScope === "saved"} onClick={showSaved}>
+                {accounts.favorites.size > 0 ? `My gear ${accounts.favorites.size}` : "My gear"}
+              </FilterButton>
+            ) : null}
             {filters.map((filter) => (
               <FilterButton
                 key={filter}
-                pressed={!searching && scope === filter}
+                pressed={!searching && activeScope === filter}
                 onClick={() => showCategory(filter)}
               >
                 {filter}
@@ -187,7 +223,14 @@ export function GearBrowser({ products }: { products: Product[] }) {
         <>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
             {shown.map((product) => (
-              <ProductCard key={product.id} product={product} />
+              <ProductCard
+                key={product.id}
+                product={product}
+                showHeart={accounts.enabled}
+                saved={accounts.favorites.has(product.asin)}
+                onToggle={() => void accounts.toggleFavorite(product.asin)}
+                onTrack={accounts.enabled ? () => accounts.trackClick(product.asin) : undefined}
+              />
             ))}
           </div>
           {canLoadMore ? (
@@ -241,12 +284,13 @@ function describeResults({
 }: {
   shown: number;
   total: number;
-  mode: "new" | "search" | "catalog";
+  mode: "new" | "search" | "saved" | "catalog";
   scope: Scope;
   usingFallback: boolean;
 }): string {
   if (total === 0) {
     if (mode === "search") return "No matches";
+    if (mode === "saved") return "Nothing saved yet";
     if (scope === "All" || scope === "new") return "No gear yet";
     return `No ${scope.toLowerCase()} yet`;
   }
@@ -256,6 +300,7 @@ function describeResults({
       ? `${total} newest ${noun}`
       : `${total} ${noun} from the last 2 weeks`;
   }
+  if (mode === "saved" && shown >= total) return `${total} saved ${noun}`;
   if (shown < total) {
     const label = mode === "catalog" && scope !== "All" && scope !== "new" ? ` · ${scope}` : "";
     return `Showing ${shown} of ${total}${label}`;
@@ -277,12 +322,16 @@ function EmptyState({
 }) {
   const title = searching
     ? "Nothing in this pocket"
-    : scope === "new" || scope === "All"
-      ? "The dump is empty"
-      : `No ${scope.toLowerCase()} yet`;
+    : scope === "saved"
+      ? "Nothing saved yet"
+      : scope === "new" || scope === "All"
+        ? "The dump is empty"
+        : `No ${scope.toLowerCase()} yet`;
   const detail = searching
     ? "Try a different word, or go back to what landed in the last 2 weeks."
-    : "When a video features one, it will show up here.";
+    : scope === "saved"
+      ? "Heart a piece and it stays in this list."
+      : "When a video features one, it will show up here.";
 
   return (
     <div className="rounded-2xl border border-dashed border-white/15 bg-white/4 px-4 py-10 text-center">

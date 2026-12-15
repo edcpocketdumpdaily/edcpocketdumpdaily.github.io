@@ -9,9 +9,10 @@ import { Button } from "@/components/ui/button.tsx";
 type AmazonButtonProps = {
   href: string;
   productName: string;
+  onTrack?: () => void;
 };
 
-export function AmazonButton({ href, productName }: AmazonButtonProps) {
+export function AmazonButton({ href, productName, onTrack }: AmazonButtonProps) {
   const taggedHref = withAmazonAssociateTag(href);
 
   return (
@@ -21,6 +22,7 @@ export function AmazonButton({ href, productName }: AmazonButtonProps) {
         target={AMAZON_LINK_TARGET}
         rel={AMAZON_LINK_REL}
         aria-label={`View ${productName} on Amazon`}
+        onClick={() => onTrack?.()}
       >
         View on Amazon
         <ArrowUpRight aria-hidden="true" />
