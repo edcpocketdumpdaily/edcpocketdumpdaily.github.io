@@ -72,7 +72,7 @@ The hosted app is the Next.js routes under `app/api`. `cursor-app.json` asks Gro
 
 `migrations/0002_password.sql` adds `password_hash`. A session is issued only when the password matches that hash. Sign-out deletes the session for the presented token. Alert signup stores an email and returns `{ "ok": true }`. It does not list other people's emails.
 
-After it has a URL, set the GitHub Actions variable `VITE_API_BASE` to that origin (no trailing slash) and rerun the Pages workflow. Until that variable is set, the production storefront does not show sign-in, hearts, My gear, the alert box, or Pocket stats.
+The Pages build uses the GitHub Actions variable `VITE_API_BASE` when it is set, and otherwise `https://pocket-accounts.apps.grok.bot`. That origin has no trailing slash.
 
 Pocket stats on the hosted app stay closed until the Apps dashboard has a secret named `STATS_CODE`. The local code `dev` is not accepted in production, and it is not accepted when `DATABASE_URL` is set.
 
@@ -80,7 +80,7 @@ Pocket stats on the hosted app stay closed until the Apps dashboard has a secret
 
 The public site is the contents of `dist/` after `npm run build:pages`. A local build uses base `/`. Set `VITE_BASE_PATH` when the site is served from a subpath.
 
-**GitHub Pages:** this repo deploys from `.github/workflows/pages.yml` on every push to `main`. The workflow runs `npm run build:pages` and publishes `dist` with `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages`. That is the same catalog deploy as before: edit `src/data/products.json`, commit to `main`, and the gear list updates. The live site is [https://edcpocketdumpdaily.github.io/](https://edcpocketdumpdaily.github.io/). `configure-pages` supplies `VITE_BASE_PATH`. An org site gets an empty base path, which the app treats as `/`. A project site such as `/edc-pocket-dump` keeps that subpath. Product photos are absolute Amazon CDN URLs, so they do not use the base path. The workflow also passes `vars.VITE_API_BASE` into the build. Leave that variable empty and the production page stays the catalog only.
+**GitHub Pages:** this repo deploys from `.github/workflows/pages.yml` on every push to `main`. The workflow runs `npm run build:pages` and publishes `dist` with `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages`. That is the same catalog deploy as before: edit `src/data/products.json`, commit to `main`, and the gear list updates. The live site is [https://edcpocketdumpdaily.github.io/](https://edcpocketdumpdaily.github.io/). `configure-pages` supplies `VITE_BASE_PATH`. An org site gets an empty base path, which the app treats as `/`. A project site such as `/edc-pocket-dump` keeps that subpath. Product photos are absolute Amazon CDN URLs, so they do not use the base path. The workflow passes `vars.VITE_API_BASE` into the build when that variable is set, and otherwise uses `https://pocket-accounts.apps.grok.bot`.
 
 **Cloudflare Pages:** build command `npm run build:pages`, output directory `dist`.
 

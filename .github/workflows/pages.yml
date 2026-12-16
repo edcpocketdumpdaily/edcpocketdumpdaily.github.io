@@ -39,7 +39,7 @@ jobs:
         run: npm run build:pages
         env:
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          VITE_API_BASE: ${{ vars.VITE_API_BASE }}
+          VITE_API_BASE: ${{ vars.VITE_API_BASE || 'https://pocket-accounts.apps.grok.bot' }}
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
