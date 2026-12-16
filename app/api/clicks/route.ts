@@ -3,6 +3,7 @@ import { sql } from "../../../server/db";
 import {
   HttpError,
   allowHit,
+  clientKey,
   empty,
   isRecord,
   preflight,
@@ -21,7 +22,7 @@ export function OPTIONS(request: Request) {
 }
 
 export const POST = route(async (request) => {
-  if (!allowHit(hits, "clicks", 600)) throw new HttpError(429, "slow_down");
+  if (!allowHit(hits, clientKey(request), 60)) throw new HttpError(429, "slow_down");
   const body = await readJson(request);
   if (!isRecord(body)) throw new HttpError(400, "invalid_json");
   const asin = normalizeAsin(body.asin);
@@ -29,7 +30,8 @@ export const POST = route(async (request) => {
   await sql(
     `insert into click_counts (asin, clicks) values ($1, 1)
      on conflict (asin) do update
-     set clicks = click_counts.clicks + 1, updated_at = now()`,
+     set clicks = click_counts.clicks + 1, updated_at = now()
+     where click_counts.clicks < 2000000000`,
     [asin],
   );
   return empty(request, 204);

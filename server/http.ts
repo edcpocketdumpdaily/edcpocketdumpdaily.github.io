@@ -41,15 +41,80 @@ export function empty(request: Request, status: number): Response {
   );
 }
 
+const MAX_BODY_BYTES = 8_000;
+
 export async function readJson(request: Request): Promise<unknown> {
-  const text = await request.text();
-  if (text.length > 8_000) throw new HttpError(413, "too_large");
+  const declared = request.headers.get("content-length");
+  if (declared !== null && (!/^\d+$/.test(declared) || Number(declared) > MAX_BODY_BYTES)) {
+    throw new HttpError(413, "too_large");
+  }
+  const text = await readBody(request);
+  if (text.length > MAX_BODY_BYTES) throw new HttpError(413, "too_large");
   if (text.trim() === "") return {};
   try {
     return JSON.parse(text) as unknown;
   } catch {
     throw new HttpError(400, "invalid_json");
   }
+}
+
+async function readBody(request: Request): Promise<string> {
+  const body = request.body;
+  if (!body) return "";
+  const reader = body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (!value || value.byteLength === 0) continue;
+      total += value.byteLength;
+      if (total > MAX_BODY_BYTES) {
+        await reader.cancel().catch(() => undefined);
+        throw new HttpError(413, "too_large");
+      }
+      chunks.push(value);
+    }
+  } catch (error) {
+    if (error instanceof HttpError) throw error;
+    throw new HttpError(400, "invalid_json");
+  }
+  if (chunks.length === 0) return "";
+  const bytes = new Uint8Array(total);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return new TextDecoder().decode(bytes);
+}
+
+export function clientKey(request: Request): string {
+  const forwarded = request.headers.get("x-forwarded-for") ?? "";
+  const hops = forwarded
+    .split(",")
+    .map((part) => part.trim())
+    .filter((part) => part !== "");
+  for (let index = hops.length - 1; index >= 0; index -= 1) {
+    const ip = normalizeIp(hops[index] ?? "");
+    if (ip) return ip;
+  }
+  const real = normalizeIp(request.headers.get("x-real-ip") ?? "");
+  return real ?? "unknown";
+}
+
+function normalizeIp(value: string): string | null {
+  const ip = value.trim().replace(/^\[|\]$/g, "");
+  if (ip.length === 0 || ip.length > 64 || !isIp(ip)) return null;
+  return ip;
+}
+
+function isIp(value: string): boolean {
+  if (/^\d{1,3}(\.\d{1,3}){3}$/.test(value)) {
+    return value.split(".").every((part) => Number(part) <= 255);
+  }
+  return value.includes(":") && /^[0-9a-f:]+$/i.test(value);
 }
 
 export function isRecord(value: unknown): value is Record<string, unknown> {

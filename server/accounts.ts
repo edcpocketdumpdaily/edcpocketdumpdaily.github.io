@@ -3,7 +3,6 @@ import { sql } from "./db";
 import { HttpError, bearer } from "./http";
 import { hashPassword, verifyPassword } from "./password";
 
-const MAX_USERS = 5_000;
 const MAX_SESSIONS = 8;
 
 type UserRow = { id: string; email: string };
@@ -12,6 +11,7 @@ type UserAuth = UserRow & { password_hash: string | null };
 export async function signInWithPassword(
   email: string,
   password: string,
+  allowCreate: () => boolean,
 ): Promise<{ email: string; token: string }> {
   const found = await sql<UserAuth>(
     "select id, email, password_hash from users where email = $1",
@@ -19,8 +19,10 @@ export async function signInWithPassword(
   );
   let user = found[0];
   if (!user) {
-    const count = await sql<{ total: number }>("select count(*)::int as total from users");
-    if (Number(count[0]?.total ?? 0) >= MAX_USERS) throw new HttpError(429, "slow_down");
+    if (!allowCreate()) {
+      await verifyPassword(password, null);
+      throw new HttpError(401, "invalid_login");
+    }
     const passwordHash = await hashPassword(password);
     const inserted = await sql<UserAuth>(
       `insert into users (id, email, password_hash) values ($1, $2, $3)
