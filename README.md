@@ -52,7 +52,7 @@ npm run dev:api
 npm run dev
 ```
 
-`npm run dev` is the storefront at http://localhost:5173. In dev it proxies `/api` to the account service on port 3000 (`npm run dev:api`). The local database is Postgres-compatible files in `.data/pglite`. Sign in with an email and a password of at least 10 characters. The first visit creates the account. The password is stored only as a scrypt hash. Pocket stats on that local service open with the code `dev`.
+`npm run dev` is the storefront at http://localhost:5173. In dev it proxies `/api` to the account service on port 3000 (`npm run dev:api`). The local database is Postgres-compatible files in `.data/pglite`. Sign in with an email and a password of at least 10 characters. The first visit creates the account. The password is stored only as a scrypt hash. Pocket stats stay closed until `STATS_CODE` is at least 16 characters.
 
 Catalog check and static build:
 
@@ -74,7 +74,7 @@ The hosted app is the Next.js routes under `app/api`. `cursor-app.json` asks Gro
 
 The Pages build uses the GitHub Actions variable `VITE_API_BASE` when it is set, and otherwise `https://pocket-accounts.apps.grok.bot`. That origin has no trailing slash.
 
-Pocket stats on the hosted app stay closed until the Apps dashboard has a secret named `STATS_CODE`. The local code `dev` is not accepted in production, and it is not accepted when `DATABASE_URL` is set.
+Pocket stats stay closed until the Apps dashboard has a secret named `STATS_CODE` of at least 16 characters. A missing or shorter code keeps the page locked. The service does not log or return that code.
 
 ## Deploy
 
