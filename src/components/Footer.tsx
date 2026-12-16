@@ -1,4 +1,5 @@
 import { FooterSocialLinks } from "@/components/SocialLinks.tsx";
+import { accountsEnabled } from "@/lib/accounts-api.ts";
 import { site } from "@/lib/site.ts";
 
 export function Footer() {
@@ -14,6 +15,14 @@ export function Footer() {
           set there and can change.
         </p>
         <FooterSocialLinks />
+        {accountsEnabled ? (
+          <a
+            href="#stats"
+            className="text-sm font-medium text-[#e0a15a] underline-offset-4 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            Pocket stats
+          </a>
+        ) : null}
       </div>
     </footer>
   );

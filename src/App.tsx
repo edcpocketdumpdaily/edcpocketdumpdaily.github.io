@@ -1,27 +1,36 @@
 import { catalog } from "@/lib/catalog.ts";
+import { AccountDialog } from "@/components/AccountDialog.tsx";
+import { AccountsProvider } from "@/components/AccountsProvider.tsx";
+import { AlertSignup } from "@/components/AlertSignup.tsx";
 import { Footer } from "@/components/Footer.tsx";
 import { GearBrowser } from "@/components/GearBrowser.tsx";
 import { Header } from "@/components/Header.tsx";
+import { StatsPanel } from "@/components/StatsPanel.tsx";
 
 export default function App() {
   return (
-    <div className="flex min-h-dvh flex-col">
-      <a
-        href="#gear"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground"
-      >
-        Skip to gear
-      </a>
-      <Header />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-4 pb-10">
-        {catalog.ok ? (
-          <GearBrowser products={catalog.products} />
-        ) : (
-          <CatalogError message={catalog.error} />
-        )}
-      </main>
-      <Footer />
-    </div>
+    <AccountsProvider>
+      <div className="flex min-h-dvh flex-col">
+        <a
+          href="#gear"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground"
+        >
+          Skip to gear
+        </a>
+        <Header />
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-4 pb-10">
+          {catalog.ok ? (
+            <GearBrowser products={catalog.products} />
+          ) : (
+            <CatalogError message={catalog.error} />
+          )}
+          <AlertSignup />
+          <StatsPanel />
+        </main>
+        <Footer />
+      </div>
+      <AccountDialog />
+    </AccountsProvider>
   );
 }
 
