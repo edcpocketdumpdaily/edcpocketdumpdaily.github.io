@@ -128,27 +128,6 @@ export function bearer(request: Request): string | null {
   return match[1];
 }
 
-export function allowHit(
-  bucket: Map<string, { n: number; reset: number }>,
-  key: string,
-  limit: number,
-  windowMs = 60_000,
-): boolean {
-  const now = Date.now();
-  const row = bucket.get(key);
-  if (!row || row.reset < now) {
-    if (bucket.size > 5_000) {
-      for (const [name, item] of bucket) {
-        if (item.reset < now) bucket.delete(name);
-      }
-    }
-    bucket.set(key, { n: 1, reset: now + windowMs });
-    return true;
-  }
-  row.n += 1;
-  return row.n <= limit;
-}
-
 export function route(
   handler: (request: Request) => Promise<Response>,
 ): (request: Request) => Promise<Response> {

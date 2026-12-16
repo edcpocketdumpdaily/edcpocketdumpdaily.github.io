@@ -1,14 +1,15 @@
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 
 const TTL_SECONDS = 60 * 60 * 12;
-const LOCAL_DEV_CODE = "dev";
+const MIN_CODE_LENGTH = 16;
+
+export const STATS_CODE_MESSAGE =
+  "Set a stats code of at least 16 characters on the App secrets card.";
 
 export function statsCode(): string | null {
   const fromEnv = process.env.STATS_CODE?.trim() ?? "";
-  if (fromEnv !== "") return fromEnv;
-  if (process.env.NODE_ENV === "production") return null;
-  if ((process.env.DATABASE_URL?.trim() ?? "") !== "") return null;
-  return LOCAL_DEV_CODE;
+  if (fromEnv.length < MIN_CODE_LENGTH) return null;
+  return fromEnv;
 }
 
 export function codeMatches(input: string): boolean {

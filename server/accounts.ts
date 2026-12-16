@@ -8,10 +8,15 @@ const MAX_SESSIONS = 8;
 type UserRow = { id: string; email: string };
 type UserAuth = UserRow & { password_hash: string | null };
 
+export async function rejectAsInvalid(password: string): Promise<never> {
+  await verifyPassword(password, null);
+  throw new HttpError(401, "invalid_login");
+}
+
 export async function signInWithPassword(
   email: string,
   password: string,
-  allowCreate: () => boolean,
+  allowCreate: () => Promise<boolean>,
 ): Promise<{ email: string; token: string }> {
   const found = await sql<UserAuth>(
     "select id, email, password_hash from users where email = $1",
@@ -19,7 +24,7 @@ export async function signInWithPassword(
   );
   let user = found[0];
   if (!user) {
-    if (!allowCreate()) {
+    if (!(await allowCreate())) {
       await verifyPassword(password, null);
       throw new HttpError(401, "invalid_login");
     }
