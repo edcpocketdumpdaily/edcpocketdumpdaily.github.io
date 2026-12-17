@@ -1068,5 +1068,45 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61eEpvy2JpL._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B08XLWKM4J?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-15"
+  },
+  {
+    "id": "B005DI2QTC",
+    "asin": "B005DI2QTC",
+    "name": "Leatherman Sidekick Multitool",
+    "category": "Multitools",
+    "description": "Pocket size 14-tool multitool with spring action pliers, wire cutters, a saw, a 420HC knife and serrated blade that open from the outside, and a 25-year warranty.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-Hu4mtWZL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B005DI2QTC?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-17"
+  },
+  {
+    "id": "B0BMGZYWX6",
+    "asin": "B0BMGZYWX6",
+    "name": "Fenix WH23R Work Headlamp",
+    "category": "Flashlights",
+    "description": "Rechargeable work headlamp with separate spotlight and floodlight, 600 lumen turbo, a glove friendly rotary switch, USB-C charging, IP66 sealing, and a motion sensor that switches the light with a wave of the hand.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71WC58jUJkL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMGZYWX6?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-17"
+  },
+  {
+    "id": "B084D1RF9Z",
+    "asin": "B084D1RF9Z",
+    "name": "Gerber Prybrid X OD Green",
+    "category": "Multitools",
+    "description": "Compact 8-tool pocket or keychain tool, 4 inches long and 1.7 oz, with a pry bar, nail puller, wire stripper, flathead drivers, bottle opener, cord wrap and a replaceable #11 hobby blade.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71K-P4ZvdzL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B084D1RF9Z?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-17"
+  },
+  {
+    "id": "B00Z9SYE1E",
+    "asin": "B00Z9SYE1E",
+    "name": "Pica Pocket with Carpenter Pencil",
+    "category": "Pens",
+    "description": "Clip-on holster for a carpenter pencil with a built-in sharpener and clamping function, clips to a pocket, belt or apron, comes with a carpenter pencil.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51sRH5wVHFL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00Z9SYE1E?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-17"
   }
 ]
