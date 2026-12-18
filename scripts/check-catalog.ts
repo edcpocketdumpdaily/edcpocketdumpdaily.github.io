@@ -18,7 +18,7 @@ const REQUIRED_DISCLOSURE =
 const REQUIRED_REL = "nofollow sponsored noopener noreferrer";
 
 const EXPECTED_COUNTS: Record<Category, number> = {
-  Knives: 23,
+  Knives: 24,
   Flashlights: 11,
   Watches: 9,
   Multitools: 14,
@@ -127,7 +127,7 @@ for (const row of parsed) {
 
 if (!catalog.ok) fail(catalog.error);
 const products = catalog.products;
-assert(products.length === 113, `Expected 113 products, found ${products.length}.`);
+assert(products.length === 114, `Expected 114 products, found ${products.length}.`);
 
 const counts = new Map<Category, number>();
 for (const category of CATEGORIES) counts.set(category, 0);
