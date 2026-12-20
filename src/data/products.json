@@ -1188,5 +1188,55 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61BROJKRJCL.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B077LYXB6B?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "B01AIYABPG",
+    "asin": "B01AIYABPG",
+    "name": "Pentel EnerGel Alloy RT Gel Pen (Blue Barrel, 0.7mm)",
+    "category": "Pens",
+    "description": "An affordable all-metal retractable EDC pen with a textured grip and smooth, fast-drying 0.7mm liquid gel ink that resists smearing.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hF7dHVC4L.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01AIYABPG?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "B001VEC2HI",
+    "asin": "B001VEC2HI",
+    "name": "Tombow AirPress Pressurized Ballpoint Pen (Black, 0.7mm)",
+    "category": "Pens",
+    "description": "A compact outdoor and jobsite EDC pen that pressurizes its ink chamber with every click so it writes upside down, on wet paper, and in dusty conditions.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hg69lin0L.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B001VEC2HI?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "B0G3HLDNB4",
+    "asin": "B0G3HLDNB4",
+    "name": "SMOOTHERPRO Titanium Bolt Action Pen (Pentel Refill Compatible)",
+    "category": "Pens",
+    "description": "A machined titanium bolt-action everyday carry pen with a smooth one-handed bolt mechanism and pocket clip, compatible with common Pentel refills.",
+    "imageUrl": "https://m.media-amazon.com/images/I/611p+2zVleL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3HLDNB4?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "B01NAB328R",
+    "asin": "B01NAB328R",
+    "name": "BASTION Stainless Steel Bolt Action Pen (Silver)",
+    "category": "Pens",
+    "description": "A heavy CNC-machined 304 stainless steel bolt-action pen built for daily carry, featuring a secure J-slot bolt and compatibility with standard Parker-style refills.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81ZjXgxGurL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01NAB328R?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "B001NXDFC8",
+    "asin": "B001NXDFC8",
+    "name": "Fisher Space Pen Military Cap-O-Matic Pen (Matte Black)",
+    "category": "Pens",
+    "description": "A matte black click-top space pen with a pressurized ink cartridge that writes in rain, grease, and freezing cold without any cap to lose.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61V8MZvqbKL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B001NXDFC8?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-20"
   }
 ]
