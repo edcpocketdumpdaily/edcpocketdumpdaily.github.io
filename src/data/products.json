@@ -1258,5 +1258,45 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716iUx1uvFL.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B01N5XTSCS?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "B077926SLG",
+    "asin": "B077926SLG",
+    "name": "Gerber Shard 7-in-1 EDC Keychain Multitool (Silver)",
+    "category": "Multitools",
+    "description": "One-piece titanium-nitride coated stainless steel keychain tool with a pry bar, bottle opener, wire stripper, and three drivers. Blade-free and TSA-friendly for everyday carry.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51l3PH9Xq-L.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B077926SLG?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "B008FV5R0Y",
+    "asin": "B008FV5R0Y",
+    "name": "Snow Joe 18-Inch Telescoping Snow Broom & Ice Scraper (SJBLZD)",
+    "category": "Car & Winter",
+    "description": "Vehicle-safe 18-inch non-abrasive polyethylene foam snow broom with a telescoping 33 to 52 inch aluminum pole and a built-in ice scraper on the reverse side.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71xpKLvrrtL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B008FV5R0Y?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "B0DG36HHYZ",
+    "asin": "B0DG36HHYZ",
+    "name": "Hydro Flask 16 oz Coffee Tumbler with Flex Sip Lid (Birch Gray)",
+    "category": "Coffee",
+    "description": "Double-wall TempShield vacuum-insulated 18/8 stainless steel 16 oz travel coffee tumbler with a leakproof twist-to-sip lid. Cupholder-friendly and keeps drinks hot up to 12 hours.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51aTVYdz9JL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG36HHYZ?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "B004VR9HP2",
+    "asin": "B004VR9HP2",
+    "name": "Timex Unisex Weekender 38mm Analog Watch (Cream Dial, Olive Strap)",
+    "category": "Watches",
+    "description": "Classic 38mm field-style quartz watch featuring an Indiglo night-light dial, 24-hour inner track, 30m splash resistance, and an easy slip-thru 20mm fabric strap.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Qj0SstDiL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B004VR9HP2?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-21"
   }
 ]
