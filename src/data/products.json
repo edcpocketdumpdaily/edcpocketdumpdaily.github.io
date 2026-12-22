@@ -1318,5 +1318,25 @@
     "imageUrl": "https://m.media-amazon.com/images/I/31UVMBqC0JL._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B07NZT97DX?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "B0B5BZLKWT",
+    "asin": "B0B5BZLKWT",
+    "name": "Acebeam Pokelit AA Flashlight (Dark Green)",
+    "category": "Flashlights",
+    "description": "Pocket-size 550-lumen EDC flashlight with a high-CRI Nichia LED, two-way clip and IP68 rating. Runs on a USB-C rechargeable 14500 cell or a standard AA.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61LKGoPKH7L.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5BZLKWT?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "B01G75P1SC",
+    "asin": "B01G75P1SC",
+    "name": "Streamlight ProTac 1L-1AA Flashlight (Black)",
+    "category": "Flashlights",
+    "description": "Dual-fuel 350-lumen EDC flashlight with a 160 meter beam, programmable modes, pocket clip and IPX7 rating. Runs on one CR123A or one AA.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71cbhUH3DEL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01G75P1SC?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-22"
   }
 ]
