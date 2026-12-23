@@ -1388,5 +1388,45 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51cG1eP-gmL._AC_SL1200_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0733ND5MN?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "B0B22Y62TX",
+    "asin": "B0B22Y62TX",
+    "name": "Knipex Pliers Wrench XS (4 inch)",
+    "category": "Multitools",
+    "description": "Pocket-size 4 inch pliers wrench with smooth parallel jaws that grip nuts up to 3/4 inch. Weighs 2.4 oz with 10 adjustment positions.",
+    "imageUrl": "https://m.media-amazon.com/images/I/819vjUsNnAL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0B22Y62TX?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "B0FKB8LCKZ",
+    "asin": "B0FKB8LCKZ",
+    "name": "Belkin 75W Car Charger with Retractable USB-C Cable",
+    "category": "Power & Tech",
+    "description": "75W car charger with a built-in 30 inch retractable USB-C cable plus USB-C and USB-A ports. Charges up to three devices at once.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51RYa9ti7cL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKB8LCKZ?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "B01J8DLGU2",
+    "asin": "B01J8DLGU2",
+    "name": "AstroAI Digital Tire Pressure Gauge 150 PSI",
+    "category": "Car & Winter",
+    "description": "Compact digital tire gauge with a backlit screen, lighted nozzle and 0 to 150 PSI range. Fits in a glovebox or console.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61P0I7H4fUL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01J8DLGU2?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "B0HC3YNQ7H",
+    "asin": "B0HC3YNQ7H",
+    "name": "YETI Rambler 12 oz Travel Bottle",
+    "category": "Coffee",
+    "description": "Insulated 12 oz stainless travel bottle with a leakproof 360-degree Commuter Cap that opens with a half twist. Dishwasher safe.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71bnksaxLML.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC3YNQ7H?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-23"
   }
 ]
