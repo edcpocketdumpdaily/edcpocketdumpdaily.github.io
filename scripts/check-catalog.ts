@@ -19,16 +19,16 @@ const REQUIRED_REL = "nofollow sponsored noopener noreferrer";
 
 const EXPECTED_COUNTS: Record<Category, number> = {
   Knives: 33,
-  Flashlights: 19,
+  Flashlights: 20,
   Watches: 13,
   Multitools: 24,
   Pens: 13,
   Wallets: 8,
   "Bags & Slings": 10,
   Sharpeners: 4,
-  Coffee: 17,
+  Coffee: 18,
   "Power & Tech": 17,
-  "Car & Winter": 11,
+  "Car & Winter": 13,
 };
 
 const MISSING_PHOTOS = new Set([
@@ -127,7 +127,7 @@ for (const row of parsed) {
 
 if (!catalog.ok) fail(catalog.error);
 const products = catalog.products;
-assert(products.length === 169, `Expected 169 products, found ${products.length}.`);
+assert(products.length === 173, `Expected 173 products, found ${products.length}.`);
 
 const counts = new Map<Category, number>();
 for (const category of CATEGORIES) counts.set(category, 0);

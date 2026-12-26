@@ -1688,5 +1688,45 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61vKUIEbK0L._AC_SL1200_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B007Q75G18?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-26"
+  },
+  {
+    "id": "B01NGZ2MOY",
+    "asin": "B01NGZ2MOY",
+    "name": "GSI Outdoors Java Drip Collapsible Pour-Over (Blue)",
+    "category": "Coffee",
+    "description": "Silicone pour-over cone that pops up to brew and collapses to a disc about 1 inch high. Fits mugs, pots and wide mouth bottles and uses number 4 paper filters, which are sold separately.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61bJuC6ZrML._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B01NGZ2MOY?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-26"
+  },
+  {
+    "id": "B09351Z6JM",
+    "asin": "B09351Z6JM",
+    "name": "Streamlight PocketMate USB Keychain Flashlight (Silver)",
+    "category": "Flashlights",
+    "description": "Half-ounce clip-on keychain light with 325 lumens on high and a 76 meter beam. Recharges by micro-USB and clips to keys, zippers or a cap.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71211DDxZgL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B09351Z6JM?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-26"
+  },
+  {
+    "id": "B00ABA08F6",
+    "asin": "B00ABA08F6",
+    "name": "Zippo 12-Hour Refillable Hand Warmer (High Polish Chrome)",
+    "category": "Car & Winter",
+    "description": "Pocket hand warmer that runs on lighter fluid with no battery, giving flameless heat for up to 12 hours. Works with a filling cup and warming bag.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61LdmBJ7odL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00ABA08F6?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-26"
+  },
+  {
+    "id": "B0F9QP1R1X",
+    "asin": "B0F9QP1R1X",
+    "name": "Rhino USA Compact Tire Plug Kit (14-Piece)",
+    "category": "Car & Winter",
+    "description": "Glovebox-size plug kit for nail and screw punctures in tubeless tires. Includes a reamer, insertion tool, 9 plugs, a pressure gauge, utility knife and lubricant.",
+    "imageUrl": "https://m.media-amazon.com/images/I/815+8icIgjL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9QP1R1X?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-26"
   }
 ]
