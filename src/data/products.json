@@ -1808,5 +1808,35 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7132JU6lYqL.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B09MH2DRWL?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-28"
+  },
+  {
+    "id": "B086GL6VB3",
+    "asin": "B086GL6VB3",
+    "name": "CJRB Feldspar (Large) Folding Knife (Blue G10, J1912)",
+    "category": "Knives",
+    "description": "Full-size CJRB folder with a 3.53 inch AR-RPM9 drop point blade, blue contoured G10 handle, liner lock and a reversible deep carry clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61AJ13uOmmL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B086GL6VB3?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-28"
+  },
+  {
+    "id": "B08KDKWTF8",
+    "asin": "B08KDKWTF8",
+    "name": "CRKT Pilar III Folding Knife (Black, 5317K)",
+    "category": "Knives",
+    "description": "Compact Jesper Voxnaes design with a 2.97 inch drop point blade, a thumb hole for one-hand opening, a frame lock and a textured G10 and stainless steel handle.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71eQTbthDHL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08KDKWTF8?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-28"
+  },
+  {
+    "id": "B002HST2U2",
+    "asin": "B002HST2U2",
+    "name": "Spyderco Tenacious Folding Knife (Black G-10, CombinationEdge)",
+    "category": "Knives",
+    "description": "Spyderco value folder with a 3.39 inch 8Cr13MoV blade that is part plain and part serrated, the Trademark Round Hole for one-hand opening, a LinerLock and a four-position pocket clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+v5PeZWoL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B002HST2U2?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-28"
   }
 ]
