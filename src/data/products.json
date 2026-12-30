@@ -1888,5 +1888,55 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71H5INZt1pL.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B06XX4G5XT?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "B0FH6WBP8J",
+    "asin": "B0FH6WBP8J",
+    "name": "RovyVon E60 Flat EDC Flashlight",
+    "category": "Flashlights",
+    "description": "A flat rechargeable EDC flashlight rated up to 1,500 lumens, with white light, UV light, a green laser, and a red side light.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71NarpQeFdL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH6WBP8J?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "B0DS8K8T7G",
+    "asin": "B0DS8K8T7G",
+    "name": "Wurkkos HD01 UV Flat Flashlight (Black)",
+    "category": "Flashlights",
+    "description": "A half-inch-thick flat flashlight rated up to 1,200 lumens that combines white light, 365 nm UV light, and RGB side lighting.",
+    "imageUrl": "https://m.media-amazon.com/images/I/6148V4f-80L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS8K8T7G?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "B0FK3CGNJ1",
+    "asin": "B0FK3CGNJ1",
+    "name": "Wuben X4 Rechargeable EDC Flashlight",
+    "category": "Flashlights",
+    "description": "A compact rechargeable EDC flashlight rated up to 1,500 lumens, with a front beam, side lighting, RGB modes, and a wheel for adjusting brightness.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Sw+7SRapL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK3CGNJ1?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "B0H69Z7H56",
+    "asin": "B0H69Z7H56",
+    "name": "Sofirn ST1 Flat EDC Flashlight",
+    "category": "Flashlights",
+    "description": "A USB-C rechargeable flat flashlight rated up to 1,500 lumens, combining spotlight and floodlight LEDs with a dual-way pocket clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/717vBIrko9L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0H69Z7H56?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-30"
+  },
+  {
+    "id": "B0G45JBD45",
+    "asin": "B0G45JBD45",
+    "name": "Nitecore EDC09 Swivel Head Flashlight",
+    "category": "Flashlights",
+    "description": "A USB-C rechargeable stainless steel flashlight rated up to 1,600 lumens, with a 102 degree swivel head, three color temperatures, and a magnetic tail.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61EgTmzMpjL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0G45JBD45?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-30"
   }
 ]
