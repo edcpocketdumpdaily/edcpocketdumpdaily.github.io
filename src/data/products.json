@@ -1948,5 +1948,55 @@
     "imageUrl": "https://m.media-amazon.com/images/I/710FEKnNkaL._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B09D39D1BD?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B0089DFGIG",
+    "asin": "B0089DFGIG",
+    "name": "Spyderco Delica 4 Lightweight Folding Knife (Black FRN, PlainEdge VG-10)",
+    "category": "Knives",
+    "description": "Spyderco's classic lightweight clip carry folder with a 2.90 inch full flat ground VG-10 plain edge blade, textured FRN handle with steel liners, sturdy back lock and a four position pocket clip. Made in Japan.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+lpUhj22L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0089DFGIG?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B0057R8SSM",
+    "asin": "B0057R8SSM",
+    "name": "Kershaw Clash Black Serrated Folding Knife (1605CKTST)",
+    "category": "Knives",
+    "description": "Blacked out Kershaw folder with a 3.1 inch 8Cr13MoV partially serrated drop point blade, SpeedSafe assisted opening with a flipper, liner lock, glass filled nylon handle and a reversible pocket clip.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81fmnOd57IL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0057R8SSM?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B00004UDGJ",
+    "asin": "B00004UDGJ",
+    "name": "Leatherman Bond 14-in-1 Multi-Tool (Burnt Sienna)",
+    "category": "Multitools",
+    "description": "Lightweight 14-in-1 Leatherman with spring action pliers, a 420HC blade, scissors and screwdrivers. Weighs 5.8 oz and folds to 4 inches for everyday carry.",
+    "imageUrl": "https://m.media-amazon.com/images/I/41qIPm0sL4L._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00004UDGJ?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B089WFYM1Z",
+    "asin": "B089WFYM1Z",
+    "name": "Gerber Truss 17-in-1 Multitool (Black, MOLLE Sheath)",
+    "category": "Multitools",
+    "description": "17-in-1 Gerber multitool with a butterfly opening, needle nose pliers, wire cutters, saw, scissors, file and drivers, plus a MOLLE compatible nylon sheath.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81Jga9hHPrL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B089WFYM1Z?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B016R90VBK",
+    "asin": "B016R90VBK",
+    "name": "Citizen Promaster Dive Eco-Drive Watch (Black, BN0150-28E)",
+    "category": "Watches",
+    "description": "ISO certified 44 mm dive watch with 200 m water resistance, a unidirectional bezel, luminous hands and markers, mineral crystal, black polyurethane strap and solar Eco-Drive power that never needs a battery.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71pkhmYteqL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B016R90VBK?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
   }
 ]
