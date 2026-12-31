@@ -2008,5 +2008,55 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71hoXZjZN9L._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B0DVZPQZXP?tag=edcpocketdu0b-20",
     "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B085B23DR3",
+    "asin": "B085B23DR3",
+    "name": "Kershaw Valve",
+    "category": "Knives",
+    "description": "A compact assisted-opening folding knife with a 2.25-inch stonewashed drop point blade and a stainless steel handle. A frame lock keeps the blade secure while open.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51qhhLfxIcL.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B085B23DR3?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B0BGJCHNZ9",
+    "asin": "B0BGJCHNZ9",
+    "name": "Vaultskin Manhattan ID",
+    "category": "Wallets",
+    "description": "A slim Italian leather bifold wallet with RFID blocking and a clear ID window. Holds up to nine cards and has a dedicated pocket for cash.",
+    "imageUrl": "https://m.media-amazon.com/images/I/710jWrXqsWL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGJCHNZ9?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B005CSYV82",
+    "asin": "B005CSYV82",
+    "name": "Maxpedition Mini Pocket Organizer",
+    "category": "Bags & Slings",
+    "description": "A black clamshell organizer pouch for carrying small EDC items in a bag or larger pocket. Elastic dividers, slip pockets, and a key leash keep essentials organized.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71WIDUIHEbL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B005CSYV82?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B0D63657GY",
+    "asin": "B0D63657GY",
+    "name": "Life360 Tile Mate",
+    "category": "Power & Tech",
+    "description": "A black Bluetooth tracker for keys, bags, and other everyday items that works with iOS and Android. Ring the tracker from your phone, or press the tracker twice to make your phone ring.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81SYpSm0gNL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0D63657GY?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "B0015ZP2AC",
+    "asin": "B0015ZP2AC",
+    "name": "Fisher Space Pen AG7",
+    "category": "Pens",
+    "description": "The chrome-plated brass Original Astronaut pen, made in the USA and closely based on the Fisher pen taken to the moon. Its pressurized cartridge writes at any angle, even upside down.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61897tPgoJL._AC_SL1500_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0015ZP2AC?tag=edcpocketdu0b-20",
+    "firstSeen": "2026-12-31"
   }
 ]
