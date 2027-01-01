@@ -28,7 +28,7 @@ const EXPECTED_COUNTS: Record<Category, number> = {
   Sharpeners: 4,
   Coffee: 20,
   "Power & Tech": 20,
-  "Car & Winter": 14,
+  "Car & Winter": 15,
 };
 
 const MISSING_PHOTOS = new Set([
@@ -127,7 +127,7 @@ for (const row of parsed) {
 
 if (!catalog.ok) fail(catalog.error);
 const products = catalog.products;
-assert(products.length === 206, `Expected 206 products, found ${products.length}.`);
+assert(products.length === 207, `Expected 207 products, found ${products.length}.`);
 
 const counts = new Map<Category, number>();
 for (const category of CATEGORIES) counts.set(category, 0);
