@@ -31,6 +31,13 @@ const ASIN_PATTERN = /^[A-Z0-9]{10}$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const ALLOWED_CATEGORY_SET = new Set<string>(ALLOWED_CATEGORIES);
 const REQUIRED_KEY_SET = new Set<string>(REQUIRED_KEYS);
+// These four catalog cards intentionally use the name tile. New adds still need a photo.
+const LEGACY_NAME_TILE_ASINS = new Set([
+  "B015TKUPIC",
+  "B07HYWFGN8",
+  "B0HK3QJBMQ",
+  "B0D5MK3D98",
+]);
 
 type SkipEntry = {
   name: string;
@@ -237,7 +244,14 @@ async function main(): Promise<void> {
     for (const key of REQUIRED_KEYS) {
       if (!(key in row)) continue;
       if (!isNonEmptyString(row[key])) {
-        errors.push(`"${label}" has an empty or non-string ${key}.`);
+        const legacyEmptyImage =
+          key === "imageUrl" &&
+          row[key] === "" &&
+          isNonEmptyString(row.asin) &&
+          LEGACY_NAME_TILE_ASINS.has(row.asin);
+        if (!legacyEmptyImage) {
+          errors.push(`"${label}" has an empty or non-string ${key}.`);
+        }
       }
     }
 
