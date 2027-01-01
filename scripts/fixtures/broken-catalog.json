@@ -1,0 +1,51 @@
+[
+  {
+    "id": "B00DUP0001",
+    "asin": "B00DUP0001",
+    "name": "Fixture duplicate first",
+    "category": "Knives",
+    "description": "Valid-looking first copy used to create a duplicate ASIN.",
+    "imageUrl": "https://m.media-amazon.com/images/I/fixture-one.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00DUP0001?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-01"
+  },
+  {
+    "id": "B00DUP0001",
+    "asin": "B00DUP0001",
+    "name": "Fixture duplicate second",
+    "category": "Knives",
+    "description": "Second copy of the same ASIN and id.",
+    "imageUrl": "https://m.media-amazon.com/images/I/fixture-two.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00DUP0001?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-01"
+  },
+  {
+    "id": "B00WRNGTAG",
+    "asin": "B00WRNGTAG",
+    "name": "Fixture wrong tag",
+    "category": "Pens",
+    "description": "Amazon URL uses the wrong Associates tag.",
+    "imageUrl": "https://m.media-amazon.com/images/I/fixture-three.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00WRNGTAG?tag=wrong-tag-20",
+    "firstSeen": "2027-01-01"
+  },
+  {
+    "id": "B00MISSFLD",
+    "asin": "B00MISSFLD",
+    "name": "Fixture missing field",
+    "category": "Wallets",
+    "imageUrl": "https://m.media-amazon.com/images/I/fixture-four.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B00MISSFLD?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-01"
+  },
+  {
+    "id": "B00BADURL1",
+    "asin": "B00BADURL1",
+    "name": "Fixture malformed URL",
+    "category": "Flashlights",
+    "description": "Amazon URL is not a usable product link.",
+    "imageUrl": "https://m.media-amazon.com/images/I/fixture-five.jpg",
+    "amazonUrl": "not-a-url",
+    "firstSeen": "2027-01-01"
+  }
+]
