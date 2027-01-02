@@ -24,7 +24,7 @@ const EXPECTED_COUNTS: Record<Category, number> = {
   Multitools: 27,
   Pens: 17,
   Wallets: 11,
-  "Bags & Slings": 14,
+  "Bags & Slings": 15,
   Sharpeners: 4,
   Coffee: 20,
   "Power & Tech": 21,
@@ -127,7 +127,7 @@ for (const row of parsed) {
 
 if (!catalog.ok) fail(catalog.error);
 const products = catalog.products;
-assert(products.length === 211, `Expected 211 products, found ${products.length}.`);
+assert(products.length === 212, `Expected 212 products, found ${products.length}.`);
 
 const counts = new Map<Category, number>();
 for (const category of CATEGORIES) counts.set(category, 0);
