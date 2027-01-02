@@ -2118,5 +2118,45 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71dkdthk2ML._AC_SL1500_.jpg",
     "amazonUrl": "https://www.amazon.com/dp/B01D3OBULC?tag=edcpocketdu0b-20",
     "firstSeen": "2027-01-02"
+  },
+  {
+    "id": "B000EI0VXY",
+    "asin": "B000EI0VXY",
+    "name": "Buck Knives 379 Solo Pocket Knife, Brown",
+    "category": "Knives",
+    "description": "A traditional lightweight slipjoint pocket knife with a 2-1/4 in modified clip point blade, woodgrain inlay handle, and nickel silver bolsters. It weighs 0.9 oz.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51CjCwkcSOL._AC_UF1000,1000_QL80_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B000EI0VXY?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-02"
+  },
+  {
+    "id": "B0001P15AI",
+    "asin": "B0001P15AI",
+    "name": "Victorinox Recruit Swiss Army Knife, Red",
+    "category": "Multitools",
+    "description": "A compact Swiss-made pocket knife with red scales and ten functions, including large and small blades, a can opener, a bottle opener, and screwdrivers.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+t0WjfNOL._AC_UF1000,1000_QL80_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B0001P15AI?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-02"
+  },
+  {
+    "id": "B08QRN7SZS",
+    "asin": "B08QRN7SZS",
+    "name": "Nite Ize Radiant 3-in-1 LED Mini Flashlight, Black",
+    "category": "Flashlights",
+    "description": "A compact 80-lumen flashlight that converts into a mini lantern and includes a red safety light. A lockout mode helps prevent accidental activation.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Uki2oZRML._AC_UF894,1000_QL80_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B08QRN7SZS?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-02"
+  },
+  {
+    "id": "B084T58VHJ",
+    "asin": "B084T58VHJ",
+    "name": "Zebra Sarasa Grand Gel Pen, Matte Black, 0.5mm",
+    "category": "Pens",
+    "description": "A refillable, retractable gel pen with a matte black barrel, gold-tone clip, and 0.5 mm black ink. Sold as a single pen.",
+    "imageUrl": "https://m.media-amazon.com/images/I/51L3Y37qr5L._AC_UF894,1000_QL80_.jpg",
+    "amazonUrl": "https://www.amazon.com/dp/B084T58VHJ?tag=edcpocketdu0b-20",
+    "firstSeen": "2027-01-02"
   }
 ]
